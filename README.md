@@ -13,16 +13,16 @@ Six of the styles in the lab. Each image opens that style, and a daily GitHub Ac
 <!-- samples:start -->
 <table>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=neo-brutalism"><img src="assets/screenshots/neo-brutalism.webp?v=bb5ab9a312" alt="Neo-brutalism"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=sato-gradients"><img src="assets/screenshots/sato-gradients.webp?v=0dcf9b7454" alt="Sato-inspired gradients"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=mexico-68"><img src="assets/screenshots/mexico-68.webp?v=f8b203d8fe" alt="Mexico 68 optical art"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=conceptual-sketch"><img src="assets/screenshots/conceptual-sketch.webp?v=c5eb8785c4" alt="Conceptual sketch"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=nasa-graphics"><img src="assets/screenshots/nasa-graphics.webp?v=5c7f8fb5a0" alt="NASA graphics manual"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=corporate-futurism"><img src="assets/screenshots/corporate-futurism.webp?v=7f1ee136e5" alt="Moody corporate futurism"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=halftone"><img src="assets/screenshots/halftone.webp?v=07a658e1bf" alt="Halftone"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=cyberpunk"><img src="assets/screenshots/cyberpunk.webp?v=5ae377de54" alt="Cyberpunk"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=grainy-gradients"><img src="assets/screenshots/grainy-gradients.webp?v=bb0d306dd9" alt="Grainy gradients"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=concrete-poetry"><img src="assets/screenshots/concrete-poetry.webp?v=d7a66856f2" alt="Concrete poetry"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=data-scrollytelling"><img src="assets/screenshots/data-scrollytelling.webp?v=24f776387f" alt="Scrollytelling"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=luxury-typography"><img src="assets/screenshots/luxury-typography.webp?v=df74890fa8" alt="Luxury typography"></a></td>
   </tr>
 </table>
 <!-- samples:end -->
