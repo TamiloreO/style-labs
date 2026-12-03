@@ -13,16 +13,16 @@ Six of the styles in the lab. Each image opens that style, and a daily GitHub Ac
 <!-- samples:start -->
 <table>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=surrealism"><img src="assets/screenshots/surrealism.webp?v=7735a6127d" alt="Surrealism"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=pixel-mosaics"><img src="assets/screenshots/pixel-mosaics.webp?v=17ec2285a0" alt="Pixel mosaics"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=editorial"><img src="assets/screenshots/editorial.webp?v=f07cae5b58" alt="Editorial design"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=minimalism"><img src="assets/screenshots/minimalism.webp?v=91b1321303" alt="Minimalism"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=contour-lines"><img src="assets/screenshots/contour-lines.webp?v=c4e30e283b" alt="Contour lines"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=ethereal"><img src="assets/screenshots/ethereal.webp?v=0317bb838c" alt="Ethereal"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=cloud-sky"><img src="assets/screenshots/cloud-sky.webp?v=1b004b6d02" alt="Cloud sky"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=blurred-photos"><img src="assets/screenshots/blurred-photos.webp?v=4ef2015a67" alt="Blurred photos"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=mexico-68"><img src="assets/screenshots/mexico-68.webp?v=f8b203d8fe" alt="Mexico 68 optical art"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=zoomable-canvas"><img src="assets/screenshots/zoomable-canvas.webp?v=7df0c82e12" alt="Zoomable canvas"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=swiss"><img src="assets/screenshots/swiss.webp?v=9736f1be1e" alt="Swiss design"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=dark-deco"><img src="assets/screenshots/dark-deco.webp?v=cbe53f4d91" alt="Dark Deco"></a></td>
   </tr>
 </table>
 <!-- samples:end -->
