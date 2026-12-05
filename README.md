@@ -13,16 +13,16 @@ Six of the styles in the lab. Each image opens that style, and a daily GitHub Ac
 <!-- samples:start -->
 <table>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=dithered-images"><img src="assets/screenshots/dithered-images.webp?v=36ee9216fe" alt="Dithered images"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=conversational-navigation"><img src="assets/screenshots/conversational-navigation.webp?v=705add7229" alt="Conversational"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=administrative-form"><img src="assets/screenshots/administrative-form.webp?v=a735aa064b" alt="Administrative form"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=cybercore"><img src="assets/screenshots/cybercore.webp?v=9df696aa6a" alt="Cybercore"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=victorian"><img src="assets/screenshots/victorian.webp?v=339e358773" alt="Victorian"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=lens-distortion"><img src="assets/screenshots/lens-distortion.webp?v=c0cf08488d" alt="Lens distortion"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=nagel-pop"><img src="assets/screenshots/nagel-pop.webp?v=0dd39a0044" alt="Nagel-inspired pop"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=skeuomorphism"><img src="assets/screenshots/skeuomorphism.webp?v=5f6b8a09e6" alt="Skeuomorphism"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=scrapbook"><img src="assets/screenshots/scrapbook.webp?v=0f55ea942c" alt="Scrapbook"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=nasa-graphics"><img src="assets/screenshots/nasa-graphics.webp?v=5c7f8fb5a0" alt="NASA graphics manual"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=stippled-gradients"><img src="assets/screenshots/stippled-gradients.webp?v=20c81563d1" alt="Stippled gradients"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=square-dot-grids"><img src="assets/screenshots/square-dot-grids.webp?v=5e8c1005c1" alt="Square-dot grids"></a></td>
   </tr>
 </table>
 <!-- samples:end -->
