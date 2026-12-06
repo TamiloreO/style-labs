@@ -13,16 +13,16 @@ Six of the styles in the lab. Each image opens that style, and a daily GitHub Ac
 <!-- samples:start -->
 <table>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=administrative-form"><img src="assets/screenshots/administrative-form.webp?v=a735aa064b" alt="Administrative form"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=cybercore"><img src="assets/screenshots/cybercore.webp?v=9df696aa6a" alt="Cybercore"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=bento"><img src="assets/screenshots/bento.webp?v=6ea53313c9" alt="Bento grid"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=swiss"><img src="assets/screenshots/swiss.webp?v=9736f1be1e" alt="Swiss design"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=nagel-pop"><img src="assets/screenshots/nagel-pop.webp?v=0dd39a0044" alt="Nagel-inspired pop"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=skeuomorphism"><img src="assets/screenshots/skeuomorphism.webp?v=5f6b8a09e6" alt="Skeuomorphism"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=y2k-sony-ads"><img src="assets/screenshots/y2k-sony-ads.webp?v=05cc684c8d" alt="Y2K Sony ads"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=conversational-navigation"><img src="assets/screenshots/conversational-navigation.webp?v=705add7229" alt="Conversational"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=stippled-gradients"><img src="assets/screenshots/stippled-gradients.webp?v=20c81563d1" alt="Stippled gradients"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=square-dot-grids"><img src="assets/screenshots/square-dot-grids.webp?v=5e8c1005c1" alt="Square-dot grids"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=psychedelic-pop"><img src="assets/screenshots/psychedelic-pop.webp?v=a114433041" alt="Psychedelic pop ads"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=surrealism"><img src="assets/screenshots/surrealism.webp?v=7735a6127d" alt="Surrealism"></a></td>
   </tr>
 </table>
 <!-- samples:end -->
