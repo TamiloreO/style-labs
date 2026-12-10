@@ -13,16 +13,16 @@ Six of the styles in the lab. Each image opens that style, and a daily GitHub Ac
 <!-- samples:start -->
 <table>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=single-hue-landscape"><img src="assets/screenshots/single-hue-landscape.webp?v=23d0fe9d9e" alt="Single-hue landscape"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=op-art"><img src="assets/screenshots/op-art.webp?v=0badf17c03" alt="Op Art"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=duotone-perfume"><img src="assets/screenshots/duotone-perfume.webp?v=7de619cb57" alt="One-colour perfume ads"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=paper-texture"><img src="assets/screenshots/paper-texture.webp?v=5887c773fb" alt="Paper texture"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=timetable-grid"><img src="assets/screenshots/timetable-grid.webp?v=bd1d0d2c66" alt="Timetable grid"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=square-dot-grids"><img src="assets/screenshots/square-dot-grids.webp?v=5e8c1005c1" alt="Square-dot grids"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=cyberpunk"><img src="assets/screenshots/cyberpunk.webp?v=5ae377de54" alt="Cyberpunk"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=french-open-posters"><img src="assets/screenshots/french-open-posters.webp?v=bda3a9b5fd" alt="French Open posters"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=thermal-gradients"><img src="assets/screenshots/thermal-gradients.webp?v=705db3b7b1" alt="Thermal gradients"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=rams-braun"><img src="assets/screenshots/rams-braun.webp?v=8a85137961" alt="Rams / Braun"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=zoomable-canvas"><img src="assets/screenshots/zoomable-canvas.webp?v=7df0c82e12" alt="Zoomable canvas"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=synthwave"><img src="assets/screenshots/synthwave.webp?v=9f5df1f498" alt="Synthwave"></a></td>
   </tr>
 </table>
 <!-- samples:end -->
