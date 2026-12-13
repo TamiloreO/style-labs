@@ -13,16 +13,16 @@ Six of the styles in the lab. Each image opens that style, and a daily GitHub Ac
 <!-- samples:start -->
 <table>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=relationship-graph"><img src="assets/screenshots/relationship-graph.webp?v=5fec4115dd" alt="Relationship graph"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=grainy-gradients"><img src="assets/screenshots/grainy-gradients.webp?v=bb0d306dd9" alt="Grainy gradients"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=felt-texture"><img src="assets/screenshots/felt-texture.webp?v=e6ea24da44" alt="Felt texture"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=googie-signs"><img src="assets/screenshots/googie-signs.webp?v=e0cdcc3ce4" alt="Googie signs"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=nasa-graphics"><img src="assets/screenshots/nasa-graphics.webp?v=5c7f8fb5a0" alt="NASA graphics manual"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=data-scrollytelling"><img src="assets/screenshots/data-scrollytelling.webp?v=24f776387f" alt="Scrollytelling"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=y2k-chrome"><img src="assets/screenshots/y2k-chrome.webp?v=71c74acd83" alt="Y2K chrome"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=impressionist-paintings"><img src="assets/screenshots/impressionist-paintings.webp?v=2ecbd47c6e" alt="Impressionist paintings"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=industrial-wayfinding"><img src="assets/screenshots/industrial-wayfinding.webp?v=885f30d1f5" alt="Wayfinding"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=y2k-clear-plastic"><img src="assets/screenshots/y2k-clear-plastic.webp?v=a5f3c3c903" alt="Y2K clear plastic"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=glassmorphism"><img src="assets/screenshots/glassmorphism.webp?v=2ba808d749" alt="Glassmorphism"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=kinetic-typography"><img src="assets/screenshots/kinetic-typography.webp?v=5d1b05df13" alt="Kinetic type"></a></td>
   </tr>
 </table>
 <!-- samples:end -->
