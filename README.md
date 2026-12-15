@@ -13,16 +13,16 @@ Six of the styles in the lab. Each image opens that style, and a daily GitHub Ac
 <!-- samples:start -->
 <table>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=felt-texture"><img src="assets/screenshots/felt-texture.webp?v=e6ea24da44" alt="Felt texture"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=googie-signs"><img src="assets/screenshots/googie-signs.webp?v=e0cdcc3ce4" alt="Googie signs"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=editorial"><img src="assets/screenshots/editorial.webp?v=f07cae5b58" alt="Editorial design"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=single-hue-landscape"><img src="assets/screenshots/single-hue-landscape.webp?v=23d0fe9d9e" alt="Single-hue landscape"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=y2k-chrome"><img src="assets/screenshots/y2k-chrome.webp?v=71c74acd83" alt="Y2K chrome"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=impressionist-paintings"><img src="assets/screenshots/impressionist-paintings.webp?v=2ecbd47c6e" alt="Impressionist paintings"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=bento"><img src="assets/screenshots/bento.webp?v=6ea53313c9" alt="Bento grid"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=y2k-sony-ads"><img src="assets/screenshots/y2k-sony-ads.webp?v=05cc684c8d" alt="Y2K Sony ads"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=glassmorphism"><img src="assets/screenshots/glassmorphism.webp?v=2ba808d749" alt="Glassmorphism"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=kinetic-typography"><img src="assets/screenshots/kinetic-typography.webp?v=5d1b05df13" alt="Kinetic type"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=nasa-graphics"><img src="assets/screenshots/nasa-graphics.webp?v=5c7f8fb5a0" alt="NASA graphics manual"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=timetable-grid"><img src="assets/screenshots/timetable-grid.webp?v=bd1d0d2c66" alt="Timetable grid"></a></td>
   </tr>
 </table>
 <!-- samples:end -->
