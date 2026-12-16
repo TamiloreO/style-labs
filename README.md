@@ -13,16 +13,16 @@ Six of the styles in the lab. Each image opens that style, and a daily GitHub Ac
 <!-- samples:start -->
 <table>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=scrapbook"><img src="assets/screenshots/scrapbook.webp?v=0f55ea942c" alt="Scrapbook"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=dithered-images"><img src="assets/screenshots/dithered-images.webp?v=36ee9216fe" alt="Dithered images"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=timetable-grid"><img src="assets/screenshots/timetable-grid.webp?v=bd1d0d2c66" alt="Timetable grid"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=nagel-pop"><img src="assets/screenshots/nagel-pop.webp?v=0dd39a0044" alt="Nagel-inspired pop"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=blueprint-grids"><img src="assets/screenshots/blueprint-grids.webp?v=39967fafc5" alt="Blueprint grids"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=wabi-sabi"><img src="assets/screenshots/wabi-sabi.webp?v=4b36ab3ebb" alt="Wabi-sabi"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=y2k-clear-plastic"><img src="assets/screenshots/y2k-clear-plastic.webp?v=a5f3c3c903" alt="Y2K clear plastic"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=luxury-typography"><img src="assets/screenshots/luxury-typography.webp?v=df74890fa8" alt="Luxury typography"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=maximalism"><img src="assets/screenshots/maximalism.webp?v=2a22021817" alt="Maximalism"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=constructivism"><img src="assets/screenshots/constructivism.webp?v=7329501c2b" alt="Constructivism"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=minimalism"><img src="assets/screenshots/minimalism.webp?v=91b1321303" alt="Minimalism"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=blurred-photos"><img src="assets/screenshots/blurred-photos.webp?v=4ef2015a67" alt="Blurred photos"></a></td>
   </tr>
 </table>
 <!-- samples:end -->
