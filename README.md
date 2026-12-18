@@ -2,7 +2,7 @@
 
 In a current world of AI Slop, we can unslop ourselves by remembering what it is to be creative. "AI as a tool, not as a masthead".
 
-Style labs is a playground for comparing interface styles on one page. The content stays the same but the typography, color, spacing and surfaces etc. change. Use the bar at the bottom to switch styles and borrow ideas for your next site. Share with others and suggest additions to this.
+Style Labs is a playground for comparing interface styles on one page. The content stays the same but the typography, color, spacing and surfaces etc. change. Use the bar at the bottom to switch styles and borrow ideas for your next site. Share with others and suggest additions to this.
 
 Live at **https://tamiloreo.github.io/style-labs/**
 
@@ -13,16 +13,16 @@ Six of the styles in the lab. Each image opens that style, and a daily GitHub Ac
 <!-- samples:start -->
 <table>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=thermal-gradients"><img src="assets/screenshots/thermal-gradients.webp?v=705db3b7b1" alt="Thermal gradients"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=conversational-navigation"><img src="assets/screenshots/conversational-navigation.webp?v=705add7229" alt="Conversational"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=thermal-gradients"><img src="assets/screenshots/thermal-gradients.webp?v=dab6d35279" alt="Thermal gradients"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=conversational-navigation"><img src="assets/screenshots/conversational-navigation.webp?v=147a3e0f9e" alt="Conversational"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=constructivism"><img src="assets/screenshots/constructivism.webp?v=7329501c2b" alt="Constructivism"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=ethereal"><img src="assets/screenshots/ethereal.webp?v=0317bb838c" alt="Ethereal"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=constructivism"><img src="assets/screenshots/constructivism.webp?v=627820405e" alt="Constructivism"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=ethereal"><img src="assets/screenshots/ethereal.webp?v=3c1d9c84aa" alt="Ethereal"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=y2k-chrome"><img src="assets/screenshots/y2k-chrome.webp?v=71c74acd83" alt="Y2K chrome"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=dark-deco"><img src="assets/screenshots/dark-deco.webp?v=cbe53f4d91" alt="Dark Deco"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=y2k-chrome"><img src="assets/screenshots/y2k-chrome.webp?v=9c64cdfe61" alt="Y2K chrome"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=dark-deco"><img src="assets/screenshots/dark-deco.webp?v=2329662d62" alt="Dark Deco"></a></td>
   </tr>
 </table>
 <!-- samples:end -->

@@ -198,3 +198,32 @@
   [data-style="duotone-perfume"] .chip,
   [data-style="duotone-perfume"] .card__link span { transition: none; transform: none; }
 }
+
+/* Preserve the existing licensed photograph and its credit.
+   The bottom image must use normal blending so the upper crimson layer can
+   recolour photographic light instead of flattening it against red. */
+[data-style="duotone-perfume"] .hero__art::before {
+  background-color: #fff;
+  background-blend-mode: color, normal;
+}
+
+/* Replace the isolated number/word stack with three editorial display lines.
+   This visibly changes the first screen on desktop and phone. */
+[data-style="duotone-perfume"] .hero__copy .hero__title {
+  font-size: clamp(2.5rem, 5.6vw, 4.6rem);
+  line-height: 1.04;
+  letter-spacing: -.04em;
+}
+[data-style="duotone-perfume"] .hero__title .hl:nth-child(2) .hw:last-child {
+  display: inline;
+}
+[data-style="duotone-perfume"] .hero__copy .hero__title em {
+  font-style: italic;
+  color: #f5b6c9;
+}
+@media (max-width: 560px) {
+  [data-style="duotone-perfume"] .hero__copy .hero__title {
+    font-size: clamp(2.2rem, 9.6vw, 2.8rem);
+    line-height: 1.08;
+  }
+}

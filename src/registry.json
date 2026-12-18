@@ -1103,5 +1103,555 @@
       "licenseUrl": "https://unsplash.com/license",
       "changes": "Resized / WebP; display crop and colour treatment vary by skin."
     }
+  },
+  {
+    "id": "bauhaus-primitives",
+    "name": "Bauhaus primitives",
+    "note": "Circle, triangle, half-disk",
+    "swatch": [
+      "#f1ead9",
+      "#bb3728",
+      "#24539b"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600;700&family=Public+Sans:wght@400;500;600;700&display=swap"
+  },
+  {
+    "id": "de-stijl-partitions",
+    "name": "De Stijl partitions",
+    "note": "Unequal planes, black joints",
+    "swatch": [
+      "#f6f4e9",
+      "#c5352b",
+      "#24529b"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&display=swap"
+  },
+  {
+    "id": "memphis-confetti",
+    "name": "Memphis confetti",
+    "note": "Disks, zigzags, offbeat corners",
+    "swatch": [
+      "#66d2c6",
+      "#f5d646",
+      "#b83971"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=Righteous&family=DM+Sans:wght@400;500;600;700&display=swap"
+  },
+  {
+    "id": "organic-cut-paper",
+    "name": "Organic cut paper",
+    "note": "Cobalt branches, scissor curves",
+    "swatch": [
+      "#f9f3df",
+      "#254cac",
+      "#efc553"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Karla:wght@400;500;600;700&display=swap"
+  },
+  {
+    "id": "flat-color-planes",
+    "name": "Flat color planes",
+    "note": "Pastel blocks, zero relief",
+    "swatch": [
+      "#eef1fc",
+      "#b4e4d4",
+      "#edb9c7"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+  },
+  {
+    "id": "albers-color-fields",
+    "name": "Albers color fields",
+    "note": "One color, different neighbors",
+    "swatch": [
+      "#d6bacd",
+      "#b5ceac",
+      "#e9c568"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=Tenor+Sans&family=Public+Sans:wght@400;500;600;700&display=swap"
+  },
+  {
+    "id": "web-one-homepage",
+    "name": "Web 1.0 homepage",
+    "note": "Serif links, homemade tables",
+    "swatch": [
+      "#fffbe8",
+      "#0000b8",
+      "#8b006d"
+    ],
+    "fonts": ""
+  },
+  {
+    "id": "aero-aquarium",
+    "name": "Aero aquarium",
+    "note": "Water lens, bubbles, green fins",
+    "swatch": [
+      "#e9fbfa",
+      "#007fa8",
+      "#a8df57"
+    ],
+    "fonts": ""
+  },
+  {
+    "id": "metro-panorama",
+    "name": "Metro panorama",
+    "note": "Thin type, flush live-tile planes",
+    "swatch": [
+      "#181651",
+      "#00618b",
+      "#00746b"
+    ],
+    "fonts": ""
+  },
+  {
+    "id": "monochrome-directory",
+    "name": "Monochrome directory",
+    "note": "One-bit stamps, ruled documents",
+    "swatch": [
+      "#ffffff",
+      "#111111",
+      "#e9e9e2"
+    ],
+    "fonts": ""
+  },
+  {
+    "id": "vapor-marble",
+    "name": "Vapor marble",
+    "note": "Pastel columns and stone plinth",
+    "swatch": [
+      "#f4d9eb",
+      "#cee9e8",
+      "#5a347b"
+    ],
+    "fonts": ""
+  },
+  {
+    "id": "teletext-pages",
+    "name": "Teletext pages",
+    "note": "Broadcast slabs and cell-built type",
+    "swatch": [
+      "#090d17",
+      "#fff26c",
+      "#74e7ff"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=VT323&display=swap"
+  },
+  {
+    "id": "boarding-stub",
+    "name": "Boarding stub",
+    "note": "Perforation and a bold tear-off strip",
+    "swatch": [
+      "#edf4f2",
+      "#153e43",
+      "#ff653c"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+  },
+  {
+    "id": "thermal-receipt",
+    "name": "Thermal receipt",
+    "note": "Continuous roll and machine-set totals",
+    "swatch": [
+      "#d4d7d1",
+      "#fffef8",
+      "#20231f"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=VT323&family=IBM+Plex+Mono:wght@400;500&display=swap"
+  },
+  {
+    "id": "postal-cancellation",
+    "name": "Postal cancellation",
+    "note": "Perforated color faces and circular ink",
+    "swatch": [
+      "#e8ece7",
+      "#183f8a",
+      "#b53e2d"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Public+Sans:wght@400;500;600&display=swap"
+  },
+  {
+    "id": "parcel-barcode",
+    "name": "Parcel barcode",
+    "note": "Priority bands and scanner geometry",
+    "swatch": [
+      "#d9d8d3",
+      "#ffffff",
+      "#111111"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=Archivo+Black&family=Roboto+Mono:wght@400;500&display=swap"
+  },
+  {
+    "id": "film-contact",
+    "name": "Film contact sheet",
+    "note": "Exposure frames and sprocket borders",
+    "swatch": [
+      "#151719",
+      "#ecebdc",
+      "#e6ad48"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+  },
+  {
+    "id": "cinema-letterboard",
+    "name": "Cinema letterboard",
+    "note": "Inset tracks and luminous framing",
+    "swatch": [
+      "#171b23",
+      "#f5f0dd",
+      "#f2bd55"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Source+Sans+3:wght@400;600&display=swap"
+  },
+  {
+    "id": "record-sleeve",
+    "name": "Record sleeve",
+    "note": "Exposed grooves, square jacket",
+    "swatch": [
+      "#eee8db",
+      "#bc4d32",
+      "#1b201e"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Oswald:wght@400;600&display=swap"
+  },
+  {
+    "id": "tape-spools",
+    "name": "Tape spools",
+    "note": "Twin reels, bridged tape",
+    "swatch": [
+      "#e9ece7",
+      "#a92c28",
+      "#242f35"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+  },
+  {
+    "id": "mixing-channels",
+    "name": "Mixing channels",
+    "note": "Fader lanes, channel strips",
+    "swatch": [
+      "#20262c",
+      "#b9c5cd",
+      "#db9d50"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+  },
+  {
+    "id": "piano-roll",
+    "name": "Piano roll",
+    "note": "Pitch rows, offset note blocks",
+    "swatch": [
+      "#f1f1f6",
+      "#584fc2",
+      "#24775f"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+  },
+  {
+    "id": "staff-notation",
+    "name": "Staff notation",
+    "note": "Five lines, stems and slurs",
+    "swatch": [
+      "#faf9f3",
+      "#242928",
+      "#415c9b"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Source+Sans+3:wght@400;500;600&display=swap"
+  },
+  {
+    "id": "signal-trace",
+    "name": "Signal trace",
+    "note": "Graticule, continuous square wave",
+    "swatch": [
+      "#eef0db",
+      "#164c43",
+      "#c76622"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+  },
+  {
+    "id": "exploded-isometric",
+    "name": "Exploded isometric",
+    "note": "Separated slabs, orthographic depth",
+    "swatch": [
+      "#f5f3ed",
+      "#8ac6cc",
+      "#d9774f"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+  },
+  {
+    "id": "mesh-volume",
+    "name": "Mesh volume",
+    "note": "Transparent cage, coloured cross-sections",
+    "swatch": [
+      "#edf2f5",
+      "#314faf",
+      "#cd7659"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Sora:wght@300;400;500;600&display=swap"
+  },
+  {
+    "id": "radial-orbit",
+    "name": "Radial orbit",
+    "note": "Peripheral bodies, circular centre",
+    "swatch": [
+      "#211c2c",
+      "#f4bd72",
+      "#afc5a2"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Urbanist:wght@400;500;600&display=swap"
+  },
+  {
+    "id": "parallax-strata",
+    "name": "Parallax strata",
+    "note": "Panoramic layers, six horizons",
+    "swatch": [
+      "#f6ead8",
+      "#d79170",
+      "#315e59"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Karla:wght@400;500;600;700&display=swap"
+  },
+  {
+    "id": "folded-facets",
+    "name": "Folded facets",
+    "note": "Triangular volume, crease edges",
+    "swatch": [
+      "#fff1ce",
+      "#ea8560",
+      "#394b9c"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Syne:wght@600;700&display=swap"
+  },
+  {
+    "id": "portal-perspective",
+    "name": "Portal perspective",
+    "note": "Six thresholds, off-centre depth",
+    "swatch": [
+      "#e8d5c3",
+      "#6b3e3c",
+      "#3d6266"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Instrument+Sans:wght@400;500;600&display=swap"
+  },
+  {
+    "id": "nouveau-whiplash",
+    "name": "Nouveau whiplash",
+    "note": "Sinuous stems, asymmetric leaves",
+    "swatch": [
+      "#e6eee0",
+      "#315c47",
+      "#9a4b36"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=Italiana&family=Lato:wght@400;600;700&display=swap"
+  },
+  {
+    "id": "stained-glass-tracery",
+    "name": "Stained glass tracery",
+    "note": "Luminous panes, radial leadwork",
+    "swatch": [
+      "#e2e7ed",
+      "#245b75",
+      "#d9b56d"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=Marcellus&family=Source+Sans+3:wght@400;600;700&display=swap"
+  },
+  {
+    "id": "cobalt-ceramic",
+    "name": "Cobalt ceramic",
+    "note": "White grout, blue floral rosettes",
+    "swatch": [
+      "#fffef8",
+      "#154e89",
+      "#d2dce4"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Nunito+Sans:wght@400;600;700&display=swap"
+  },
+  {
+    "id": "cross-stitch-sampler",
+    "name": "Cross stitch sampler",
+    "note": "Crossed thread, linen bands",
+    "swatch": [
+      "#f1eadb",
+      "#7d3438",
+      "#3c6048"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Public+Sans:wght@400;600;700&display=swap"
+  },
+  {
+    "id": "woodblock-waves",
+    "name": "Woodblock waves",
+    "note": "Indigo crests, ink contour strokes",
+    "swatch": [
+      "#eee3c9",
+      "#1d526e",
+      "#a13e2e"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap"
+  },
+  {
+    "id": "illuminated-manuscript",
+    "name": "Illuminated manuscript",
+    "note": "Rubrics, gilt initials, marginal vines",
+    "swatch": [
+      "#f1e6cb",
+      "#913a30",
+      "#245694"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Spectral:wght@400;600;700&display=swap"
+  },
+  {
+    "id": "metro-routes",
+    "name": "Metro routes",
+    "note": "Lines meet at white stations",
+    "swatch": [
+      "#fafbf7",
+      "#155dac",
+      "#162c40"
+    ],
+    "fonts": ""
+  },
+  {
+    "id": "activity-rings",
+    "name": "Activity rings",
+    "note": "Three arcs on a black field",
+    "swatch": [
+      "#090a0c",
+      "#b8ee34",
+      "#fafafa"
+    ],
+    "fonts": ""
+  },
+  {
+    "id": "kanban-swimlanes",
+    "name": "Kanban lanes",
+    "note": "Workflow columns and task stacks",
+    "swatch": [
+      "#eef1f7",
+      "#654ac8",
+      "#23273b"
+    ],
+    "fonts": ""
+  },
+  {
+    "id": "contribution-year",
+    "name": "Contribution year",
+    "note": "A year in stepped cell intensity",
+    "swatch": [
+      "#f5f8f5",
+      "#276642",
+      "#182c22"
+    ],
+    "fonts": ""
+  },
+  {
+    "id": "periodic-index",
+    "name": "Periodic index",
+    "note": "Stepped families and index cells",
+    "swatch": [
+      "#f9f8ee",
+      "#725731",
+      "#242b2a"
+    ],
+    "fonts": ""
+  },
+  {
+    "id": "calendar-day",
+    "name": "Day planner",
+    "note": "Selected day and event rail",
+    "swatch": [
+      "#f4f6ff",
+      "#355cbd",
+      "#242d49"
+    ],
+    "fonts": ""
+  },
+  {
+    "id": "daily-broadsheet",
+    "name": "Daily broadsheet",
+    "note": "Masthead, lead and narrow news columns",
+    "swatch": [
+      "#fcfcf7",
+      "#1a1a18",
+      "#1a1a18"
+    ],
+    "fonts": ""
+  },
+  {
+    "id": "balloon-lettering",
+    "name": "Balloon lettering",
+    "note": "Inflated words, tied clusters",
+    "swatch": [
+      "#fffaf2",
+      "#2849b2",
+      "#ce5285"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito+Sans:wght@400;600;700;800&display=swap"
+  },
+  {
+    "id": "paint-drips",
+    "name": "Paint drips",
+    "note": "Spill canopy, hanging lobes",
+    "swatch": [
+      "#f7f4e9",
+      "#cfea61",
+      "#753db0"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito+Sans:wght@400;600;700;800&display=swap"
+  },
+  {
+    "id": "kawaii-mascot",
+    "name": "Kawaii mascot",
+    "note": "Candy stage, tiny friendly face",
+    "swatch": [
+      "#fff6ed",
+      "#ffd96f",
+      "#b63f64"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito+Sans:wght@400;600;700;800&display=swap"
+  },
+  {
+    "id": "die-cut-peel",
+    "name": "Die-cut peel",
+    "note": "White contour, curled corners",
+    "swatch": [
+      "#d0e3f3",
+      "#ffcc8e",
+      "#134e82"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Nunito+Sans:wght@400;600;700;800&display=swap"
+  },
+  {
+    "id": "classroom-chalk",
+    "name": "Classroom chalk",
+    "note": "Slate board, chalk tray rules",
+    "swatch": [
+      "#203d34",
+      "#f4df91",
+      "#efb4a1"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&display=swap"
+  },
+  {
+    "id": "broadcast-scoreboard",
+    "name": "Broadcast scoreboard",
+    "note": "Score straps, stat compartments",
+    "swatch": [
+      "#101827",
+      "#65dce8",
+      "#eeb454"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&family=Barlow:wght@400;500;600;700&display=swap"
+  },
+  {
+    "id": "playing-card-table",
+    "name": "Playing-card table",
+    "note": "Suit pips, mirrored corners",
+    "swatch": [
+      "#145443",
+      "#fffdf4",
+      "#b52935"
+    ],
+    "fonts": "https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,700&family=Libre+Franklin:wght@400;500;600;700&display=swap"
   }
 ]

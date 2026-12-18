@@ -506,3 +506,46 @@
     display: none;
   }
 }
+
+/* replace the column-chart silhouette with a true node field. */
+:root[data-style="relationship-graph"] .hero__title em {
+  display: inline-block;
+  padding: .03em .2em .09em;
+  border: 2px solid #7cf5d0;
+  border-radius: 999px;
+  background: #122a30;
+  color: #a5ffe1;
+  font-style: normal;
+  line-height: .95;
+}
+:root[data-style="relationship-graph"] .art__bars {
+  display: block;
+  position: relative;
+  height: clamp(132px, 16vw, 192px);
+  margin-block: 16px;
+  background:
+    linear-gradient(25deg, transparent 49.5%, #467889 49.5% 50.5%, transparent 50.5%) 0 0 / 100% 100%,
+    linear-gradient(-28deg, transparent 49.5%, #4665a0 49.5% 50.5%, transparent 50.5%) 0 0 / 100% 100%,
+    linear-gradient(90deg, transparent 49.5%, #467889 49.5% 50.5%, transparent 50.5%) 0 0 / 100% 100%;
+}
+:root[data-style="relationship-graph"] .art__bars::before { display: none; }
+:root[data-style="relationship-graph"] .art__bars i {
+  position: absolute;
+  width: 36px;
+  height: 36px !important;
+  border: 2px solid #7cf5d0;
+  border-radius: 50%;
+  background: #173d44;
+  opacity: 1;
+  box-shadow: 0 0 0 5px #111a2e, 0 0 20px #7cf5d033;
+  transform: translate(-50%, -50%);
+}
+:root[data-style="relationship-graph"] .art__bars i:nth-child(2n) { background: #243b73; border-color: #7297ff; }
+:root[data-style="relationship-graph"] .art__bars i:nth-child(1) { left: 8%; top: 76%; }
+:root[data-style="relationship-graph"] .art__bars i:nth-child(2) { left: 30%; top: 26%; }
+:root[data-style="relationship-graph"] .art__bars i:nth-child(3) { left: 50%; top: 50%; width: 52px; height: 52px !important; }
+:root[data-style="relationship-graph"] .art__bars i:nth-child(4) { left: 70%; top: 24%; }
+:root[data-style="relationship-graph"] .art__bars i:nth-child(5) { left: 92%; top: 76%; }
+:root[data-style="relationship-graph"] .art__bars i:nth-child(6) { left: 50%; top: 88%; }
+:root[data-style="relationship-graph"] .art__bars i::before,
+:root[data-style="relationship-graph"] .art__bars i::after { display: none; }

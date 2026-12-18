@@ -241,3 +241,58 @@
     max-width:14ch; font-size:clamp(2.9rem,4.9vw,4.4rem);
   }
 }
+
+/* bounded soap-film forms instead of undifferentiated coloured fog. */
+:root[data-style="iridescent-shapes"] .decor__a {
+  left: auto;
+  right: 4vw;
+  top: 105px;
+  bottom: auto;
+  width: clamp(280px, 43vw, 570px);
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: conic-gradient(from 30deg, #b6ffee, #8acaff, #b092ef, #ffb5d8, #fff1c9, #a5ffe0, #b6ffee);
+  -webkit-mask-image: radial-gradient(circle, transparent 0 53%, #000 55% 63%, transparent 66%);
+  mask-image: radial-gradient(circle, transparent 0 53%, #000 55% 63%, transparent 66%);
+  filter: blur(1px);
+  opacity: .8;
+  mix-blend-mode: screen;
+  animation: none;
+}
+:root[data-style="iridescent-shapes"] .decor__b {
+  right: 32vw;
+  top: 145px;
+  width: clamp(140px, 18vw, 245px);
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: conic-gradient(from 210deg, #c5ffdf, #91d7ff, #d5baff, #ffc4dc, #c5ffdf);
+  -webkit-mask-image: radial-gradient(circle, transparent 0 54%, #000 57% 64%, transparent 67%);
+  mask-image: radial-gradient(circle, transparent 0 54%, #000 57% 64%, transparent 67%);
+  filter: blur(1px);
+  opacity: .65;
+  animation: none;
+}
+:root[data-style="iridescent-shapes"] .hero .hero__title em {
+  color: #bcffdf;
+  background: linear-gradient(100deg, #bcffdf 0%, #aee5ff 40%, #efc6ff 75%, #ffddcf 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+@media (max-width: 980px) {
+  :root[data-style="iridescent-shapes"] .decor__a,
+  :root[data-style="iridescent-shapes"] .decor__b { display:none; }
+  :root[data-style="iridescent-shapes"] .hero__copy { position:relative; }
+  :root[data-style="iridescent-shapes"] .hero__copy::after,
+  :root[data-style="iridescent-shapes"] .hero__copy::before {
+    content:""; position:absolute; pointer-events:none; right:0; top:-26px;
+    width:clamp(56px,17vw,84px); aspect-ratio:1; border-radius:50%;
+    background:conic-gradient(from 30deg,#b6ffee,#8acaff,#b092ef,#ffb5d8,#fff1c9,#a5ffe0,#b6ffee);
+    mask-image:radial-gradient(circle,transparent 0 54%,#000 57% 64%,transparent 67%);
+  }
+  :root[data-style="iridescent-shapes"] .hero__copy::before {
+    width:clamp(32px,9vw,42px); right:clamp(36px,11vw,52px); top:-14px; transform:rotate(180deg);
+  }
+}

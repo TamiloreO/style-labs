@@ -1,0 +1,81 @@
+/* Activity rings: Original large wearable ring instrument with score-disc sections. */
+[data-style="activity-rings"] {
+ --bg:#090a0c; --bg-2:#18191d; --ink:#fafafa; --ink-2:#c4c5cb; --ink-3:#c4c5cb;
+ --surface:#18191d; --surface-2:#090a0c; --line:#3c3e45; --accent:#b8ee34; --accent-2:#b8ee34; --on-accent:#090a0c;
+ --font-display:"Arial Rounded MT Bold",system-ui,sans-serif; --font-text:system-ui,sans-serif; --font-label:system-ui,sans-serif;
+ --display-size:clamp(2.7rem,5.8vw,5.4rem); --display-weight:700; --display-track:-.035em; --display-lh:1.02;
+ --radius:6px; --radius-sm:3px; --radius-lg:10px; --card-shadow:none; --shadow:none;
+ --pad:clamp(18px,4vw,48px); --section-y:clamp(48px,6vw,88px); --maxw:1240px;
+ --btn-bg:#b8ee34; --btn-ink:var(--on-accent); --btn-border:1px solid #b8ee34; --btn-radius:6px; --btn-pad:.9em 1.2em;
+ --sw-bg:#18191d; --sw-ink:#f9fafc; --sw-line:#575961;
+ --sw-active-bg:#b8ee34; --sw-active-ink:var(--on-accent); --sw-radius:6px; --sw-font:system-ui,sans-serif; --sw-blur:0px;
+}
+[data-style="activity-rings"] body { background:var(--bg); line-height:1.6; }
+[data-style="activity-rings"] .hero { grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(24px,4vw,60px); }
+[data-style="activity-rings"] .hero__copy, [data-style="activity-rings"] .hero__art, [data-style="activity-rings"] .card, [data-style="activity-rings"] .tile { min-width:0; }
+[data-style="activity-rings"] .hero__art { max-width:none; width:100%; }
+[data-style="activity-rings"] .hero__title em { color:var(--accent); font-style:normal; }
+[data-style="activity-rings"] .hero__meta dt { color:var(--ink-2); }
+[data-style="activity-rings"] .btn { min-height:44px; }
+[data-style="activity-rings"] .btn--ghost { background:transparent; color:var(--ink); border-color:var(--line); }
+[data-style="activity-rings"] .cards { grid-template-columns:repeat(3,minmax(0,1fr)); }
+[data-style="activity-rings"] .card__index { font-size:.85rem; font-weight:700; }
+[data-style="activity-rings"] .tile__label { color:var(--ink-2); }
+[data-style="activity-rings"] .art__bars i { opacity:1; transition:none; }
+[data-style="activity-rings"] .switcher__bar { box-shadow:0 3px 16px #0002; }
+[data-style="activity-rings"] .switcher__rail { min-width:0; }
+[data-style="activity-rings"] .switcher .chip[aria-pressed="true"] { background:var(--sw-active-bg); color:var(--sw-active-ink); border-color:var(--sw-active-bg); }
+[data-style="activity-rings"] .sheet__panel { border-top:5px solid var(--accent); border-radius:var(--radius-lg) var(--radius-lg) 0 0; }
+
+[data-style="activity-rings"] .site-header { background:#090a0c; border:0; }
+[data-style="activity-rings"] .brand__mark { color:#ff526b; }
+[data-style="activity-rings"] .hero { align-items:center; }
+[data-style="activity-rings"] .hero__title { font-weight:800; max-width:12ch; }
+[data-style="activity-rings"] .hero__title .hl { display:block; }
+[data-style="activity-rings"] .hero__meta { border:0; gap:12px; }
+[data-style="activity-rings"] .hero__meta div { border-radius:50%; width:110px; aspect-ratio:1; justify-content:center; text-align:center; border:3px solid #ff526b; }
+[data-style="activity-rings"] .hero__meta div:nth-child(2) { border-color:#b8ee34; } [data-style="activity-rings"] .hero__meta div:nth-child(3) { border-color:#59d7ed; }
+[data-style="activity-rings"] .art { display:grid; place-items:center; aspect-ratio:1; padding:24px; border:0; border-radius:38%; background:#101114; }
+[data-style="activity-rings"] .art__head { position:absolute; inset:24px 28px auto; border:0; z-index:2; }
+[data-style="activity-rings"] .art__stat { position:relative; z-index:2; display:grid; text-align:center; justify-items:center; padding:0; gap:9px; }
+[data-style="activity-rings"] .art__stat b { font-size:clamp(3rem,6vw,5.5rem); }
+[data-style="activity-rings"] .art__bars { position:absolute; inset:15%; display:block; height:auto; padding:0; }
+[data-style="activity-rings"] .art__bars i { position:absolute; inset:0; width:100%; height:100%; border-radius:50%; background:conic-gradient(#ff526b 0 78%,#391720 78% 100%); mask:radial-gradient(farthest-side,transparent calc(100% - 15px),#000 calc(100% - 14px)); }
+[data-style="activity-rings"] .art__bars i:nth-child(2) { inset:10%; width:80%; height:80%; background:conic-gradient(#b8ee34 0 88%,#26351b 88% 100%); }
+[data-style="activity-rings"] .art__bars i:nth-child(3) { inset:20%; width:60%; height:60%; background:conic-gradient(#59d7ed 0 64%,#14313a 64% 100%); }
+[data-style="activity-rings"] .art__bars i:nth-child(n+4) { display:none; }
+[data-style="activity-rings"] .art__list { position:absolute; bottom:8%; display:flex; gap:8px; width:35%; }
+[data-style="activity-rings"] .art__list span { flex:1; height:4px; background:#ff526b; }
+[data-style="activity-rings"] .art__list span:nth-child(2) { background:#b8ee34; } [data-style="activity-rings"] .art__list span:nth-child(3) { background:#59d7ed; }
+[data-style="activity-rings"] .ticker { border:0; background:#18191d; }
+[data-style="activity-rings"] .cards { gap:20px; }
+[data-style="activity-rings"] .card { border:0; border-radius:30px; background:#18191d; padding-top:28px; }
+[data-style="activity-rings"] .card__index { border:5px solid #ff526b; border-radius:50%; width:58px; height:58px; display:grid; place-items:center; color:#fff; }
+[data-style="activity-rings"] .card:nth-child(2) .card__index { border-color:#b8ee34; } [data-style="activity-rings"] .card:nth-child(3) .card__index { border-color:#59d7ed; }
+[data-style="activity-rings"] .card__link { color:#b8ee34; }
+[data-style="activity-rings"] .bento { display:flex; flex-wrap:wrap; gap:18px; }
+[data-style="activity-rings"] .tile { flex:1 1 240px; min-height:220px; border:0; background:#18191d; border-radius:30px; }
+[data-style="activity-rings"] .tile__figure { color:#b8ee34; font-weight:800; }
+[data-style="activity-rings"] .tile--wide { flex-basis:320px; }
+[data-style="activity-rings"] .tile--accent { background:#27361c; }
+[data-style="activity-rings"] .quote { border:0; text-align:left; justify-items:start; }
+[data-style="activity-rings"] .quote__text { max-width:32ch; font-weight:650; }
+[data-style="activity-rings"] .quote__avatar { background:#090a0c; border:5px solid #59d7ed; box-shadow:0 0 0 4px #090a0c,0 0 0 8px #ff526b; }
+[data-style="activity-rings"] .closing__inner { background:#18191d; border:0; border-radius:36px; }
+[data-style="activity-rings"] .switcher__bar { border-radius:24px; } [data-style="activity-rings"] .chip { border-radius:18px; }
+
+@media (max-width:980px) {
+ [data-style="activity-rings"] .hero { grid-template-columns:minmax(0,1fr); }
+ [data-style="activity-rings"] .cards { grid-template-columns:minmax(0,1fr); }
+ [data-style="activity-rings"] .section__head { grid-template-columns:minmax(0,1fr); }
+}
+@media (max-width:560px) {
+ [data-style="activity-rings"] .bento { grid-template-columns:minmax(0,1fr); }
+ [data-style="activity-rings"] .tile, [data-style="activity-rings"] .tile--wide { grid-column:1/-1; grid-row:auto; }
+ [data-style="activity-rings"] .hero__title { font-size:clamp(2.6rem,11vw,3.8rem); overflow-wrap:anywhere; }
+ [data-style="activity-rings"] .hero__actions .btn { max-width:100%; }
+ [data-style="activity-rings"] .quote__text { font-size:clamp(1.5rem,7vw,2.2rem); }
+}
+@media (prefers-reduced-motion:reduce) {
+ [data-style="activity-rings"] *, [data-style="activity-rings"] *::before, [data-style="activity-rings"] *::after { animation:none !important; transition:none !important; }
+}

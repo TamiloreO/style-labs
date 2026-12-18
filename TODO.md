@@ -1,4 +1,4 @@
-# Style Lab: build outcomes
+# Style Labs: build outcomes
 
 ## [x] 1. One shared front page, 22 skins
 
@@ -28,7 +28,7 @@
 
 The initial version was pushed to GitHub and the Manus canonical repository after explicit approval. The repository has since been renamed to `TamiloreO/style-labs` for the requested project-page namespace.
 
-## [x] 5. TamiloreO’s Style Lab rebrand
+## [x] 5. TamiloreO’s Style Labs rebrand
 
 - Replace the unrelated studio identity and fictional company claims with TamiloreO’s design playground.
 - Explain that visitors can switch all 22 styles, compare them on mobile and laptop, and use them as inspiration for their next sites.

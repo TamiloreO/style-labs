@@ -58,7 +58,8 @@ function minifyCss(css) {
       while (j < css.length && /\s/.test(css[j])) j++;
       const prev = out[out.length - 1] || "";
       const next = css[j] || "";
-      if (!"{};:,".includes(prev) && !"{};:,".includes(next)) out += " ";
+      // A space before :is() or :focus distinguishes descendants from the parent.
+      if (!"{};:,".includes(prev) && !"{};,".includes(next)) out += " ";
       i = j;
       continue;
     }
@@ -140,7 +141,7 @@ const ordered = [...files].sort((a, b) => {
   return a.localeCompare(b);
 });
 const bundle =
-  "/* Style Lab, generated file. Edit src/styles/*.css and rebuild. */\n" +
+  "/* Style Labs, generated file. Edit src/styles/*.css and rebuild. */\n" +
   ordered.map((file) => written.get(outputName(file)).replaceAll("../assets/", "assets/")).join("\n");
 await writeFile(join(publicDir, "styles.css"), bundle, "utf8");
 
@@ -151,8 +152,10 @@ const ids = registry.map((s) => s.id);
 const count = registry.length;
 const registryJson = JSON.stringify(registry);
 
+const template = await readFile(join(here, "src", "index.html"), "utf8");
 const version = createHash("sha1")
   .update(ordered.map((file) => written.get(outputName(file))).join(""))
+  .update(template)
   .update(appJs)
   .update(rippleJs)
   .update(stageJs)
@@ -183,7 +186,6 @@ const assetMap = [
   [`src="stage.js"`, `src="${withVersion("stage.js")}"`],
 ];
 
-const template = await readFile(join(here, "src", "index.html"), "utf8");
 let page = template
   .replaceAll("{{CountWord}}", spell(count).charAt(0).toUpperCase() + spell(count).slice(1))
   .replaceAll("{{CountWordNb}}",

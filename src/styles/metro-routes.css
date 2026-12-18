@@ -1,0 +1,78 @@
+/* Metro routes: Original route diagram, station rails and color-key hierarchy. */
+[data-style="metro-routes"] {
+ --bg:#fafbf7; --bg-2:#ffffff; --ink:#162c40; --ink-2:#505968; --ink-3:#505968;
+ --surface:#ffffff; --surface-2:#fafbf7; --line:#cdd3d9; --accent:#155dac; --accent-2:#155dac; --on-accent:#ffffff;
+ --font-display:"Arial",sans-serif; --font-text:"Arial",sans-serif; --font-label:"Arial",sans-serif;
+ --display-size:clamp(2.7rem,5.8vw,5.4rem); --display-weight:700; --display-track:-.035em; --display-lh:1.02;
+ --radius:6px; --radius-sm:3px; --radius-lg:10px; --card-shadow:none; --shadow:none;
+ --pad:clamp(18px,4vw,48px); --section-y:clamp(48px,6vw,88px); --maxw:1240px;
+ --btn-bg:#155dac; --btn-ink:var(--on-accent); --btn-border:1px solid #155dac; --btn-radius:6px; --btn-pad:.9em 1.2em;
+ --sw-bg:#162c40; --sw-ink:#fafbf7; --sw-line:#69737f;
+ --sw-active-bg:#155dac; --sw-active-ink:var(--on-accent); --sw-radius:6px; --sw-font:"Arial",sans-serif; --sw-blur:0px;
+}
+[data-style="metro-routes"] body { background:var(--bg); line-height:1.6; }
+[data-style="metro-routes"] .hero { grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(24px,4vw,60px); }
+[data-style="metro-routes"] .hero__copy, [data-style="metro-routes"] .hero__art, [data-style="metro-routes"] .card, [data-style="metro-routes"] .tile { min-width:0; }
+[data-style="metro-routes"] .hero__art { max-width:none; width:100%; }
+[data-style="metro-routes"] .hero__title em { color:var(--accent); font-style:normal; }
+[data-style="metro-routes"] .hero__meta dt { color:var(--ink-2); }
+[data-style="metro-routes"] .btn { min-height:44px; }
+[data-style="metro-routes"] .btn--ghost { background:transparent; color:var(--ink); border-color:var(--line); }
+[data-style="metro-routes"] .cards { grid-template-columns:repeat(3,minmax(0,1fr)); }
+[data-style="metro-routes"] .card__index { font-size:.85rem; font-weight:700; }
+[data-style="metro-routes"] .tile__label { color:var(--ink-2); }
+[data-style="metro-routes"] .art__bars i { opacity:1; transition:none; }
+[data-style="metro-routes"] .switcher__bar { box-shadow:0 3px 16px #0002; }
+[data-style="metro-routes"] .switcher__rail { min-width:0; }
+[data-style="metro-routes"] .switcher .chip[aria-pressed="true"] { background:var(--sw-active-bg); color:var(--sw-active-ink); border-color:var(--sw-active-bg); }
+[data-style="metro-routes"] .sheet__panel { border-top:5px solid var(--accent); border-radius:var(--radius-lg) var(--radius-lg) 0 0; }
+
+[data-style="metro-routes"] .site-header { border-bottom:5px solid var(--accent); background:var(--bg); }
+[data-style="metro-routes"] .brand__mark { border:3px solid var(--accent); border-radius:50%; padding:3px; width:34px; height:34px; }
+[data-style="metro-routes"] .hero__title .hl { display:block; }
+[data-style="metro-routes"] .hero__title { border-left:8px solid #da493c; padding-left:20px; }
+[data-style="metro-routes"] .hero__meta { border-top:0; gap:20px; }
+[data-style="metro-routes"] .hero__meta div { padding-left:14px; border-left:5px solid var(--accent); }
+[data-style="metro-routes"] .hero__meta div:nth-child(2) { border-color:#da493c; }
+[data-style="metro-routes"] .hero__meta div:nth-child(3) { border-color:#218b60; }
+[data-style="metro-routes"] .art { border:0; padding:24px 20px; background:#fff; min-height:410px; }
+[data-style="metro-routes"] .art__head { border-bottom:2px solid var(--ink); }
+[data-style="metro-routes"] .art__bars { position:relative; display:block; height:210px; margin-top:15px; padding:0; }
+[data-style="metro-routes"] .art__bars i { position:absolute; display:block; width:80%; height:7px; border-radius:0; background:#155dac; left:4%; top:20%; transform:rotate(0); }
+[data-style="metro-routes"] .art__bars i::before, [data-style="metro-routes"] .art__bars i::after { content:""; position:absolute; width:17px; height:17px; border:3px solid #162c40; background:#fff; border-radius:50%; top:-5px; }
+[data-style="metro-routes"] .art__bars i::before { left:15%; } [data-style="metro-routes"] .art__bars i::after { right:8%; }
+[data-style="metro-routes"] .art__bars i:nth-child(2) { background:#da493c; width:72%; top:45%; left:15%; transform:rotate(-35deg); }
+[data-style="metro-routes"] .art__bars i:nth-child(3) { background:#218b60; width:62%; top:66%; left:10%; }
+[data-style="metro-routes"] .art__bars i:nth-child(4) { background:#a179b0; width:62%; top:48%; left:27%; transform:rotate(45deg); }
+[data-style="metro-routes"] .art__bars i:nth-child(5) { background:#d29c14; width:40%; top:85%; left:44%; }
+[data-style="metro-routes"] .art__bars i:nth-child(6) { background:#155dac; width:28%; top:33%; left:60%; transform:rotate(90deg); }
+[data-style="metro-routes"] .art__list { display:flex; gap:16px; }
+[data-style="metro-routes"] .art__list span { width:30%; height:6px; background:#155dac; }
+[data-style="metro-routes"] .art__list span:nth-child(2) { background:#da493c; } [data-style="metro-routes"] .art__list span:nth-child(3) { background:#218b60; }
+[data-style="metro-routes"] .ticker { border:0; background:var(--ink); } [data-style="metro-routes"] .ticker__group { color:#fff; }
+[data-style="metro-routes"] .card { border:0; border-left:7px solid #155dac; border-radius:0; background:transparent; }
+[data-style="metro-routes"] .card:nth-child(2) { border-color:#da493c; } [data-style="metro-routes"] .card:nth-child(3) { border-color:#218b60; }
+[data-style="metro-routes"] .card__index { width:34px; height:34px; border:3px solid currentColor; border-radius:50%; display:grid; place-items:center; }
+[data-style="metro-routes"] .bento { display:flex; flex-wrap:wrap; gap:0; border-block:2px solid var(--ink); }
+[data-style="metro-routes"] .tile { flex:1 1 240px; border:0; border-right:1px solid var(--line); border-radius:0; background:transparent; }
+[data-style="metro-routes"] .quote { text-align:left; justify-items:start; border:0; border-left:7px solid #218b60; padding-left:28px; }
+[data-style="metro-routes"] .quote__avatar { background:#fff; border:5px solid #218b60; }
+[data-style="metro-routes"] .closing__inner { border:0; border-top:7px solid #da493c; background:#edf3f8; }
+[data-style="metro-routes"] .switcher__bar { border-top:4px solid #d29c14; border-radius:0; }
+[data-style="metro-routes"] .chip__dot { border:2px solid #fff; width:12px; height:12px; }
+
+@media (max-width:980px) {
+ [data-style="metro-routes"] .hero { grid-template-columns:minmax(0,1fr); }
+ [data-style="metro-routes"] .cards { grid-template-columns:minmax(0,1fr); }
+ [data-style="metro-routes"] .section__head { grid-template-columns:minmax(0,1fr); }
+}
+@media (max-width:560px) {
+ [data-style="metro-routes"] .bento { grid-template-columns:minmax(0,1fr); }
+ [data-style="metro-routes"] .tile, [data-style="metro-routes"] .tile--wide { grid-column:1/-1; grid-row:auto; }
+ [data-style="metro-routes"] .hero__title { font-size:clamp(2.6rem,11vw,3.8rem); overflow-wrap:anywhere; }
+ [data-style="metro-routes"] .hero__actions .btn { max-width:100%; }
+ [data-style="metro-routes"] .quote__text { font-size:clamp(1.5rem,7vw,2.2rem); }
+}
+@media (prefers-reduced-motion:reduce) {
+ [data-style="metro-routes"] *, [data-style="metro-routes"] *::before, [data-style="metro-routes"] *::after { animation:none !important; transition:none !important; }
+}

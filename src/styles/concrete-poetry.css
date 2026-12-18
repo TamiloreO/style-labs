@@ -499,3 +499,35 @@
   color: var(--sw-active-ink);
   border-color: transparent;
 }
+
+/* preserve composed word rows instead of flattening the poem on phones. */
+:root[data-style="concrete-poetry"] .hero__title {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 100%;
+  gap: .2em;
+  font-size: clamp(2rem, 4.8vw, 4rem);
+  line-height: .95;
+}
+:root[data-style="concrete-poetry"] .hero__title .hl {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: nowrap;
+  gap: .15em;
+  padding: 0;
+}
+:root[data-style="concrete-poetry"] .hero__title .hl:nth-child(1) { justify-content: space-between; }
+:root[data-style="concrete-poetry"] .hero__title .hl:nth-child(2) { justify-content: flex-end; }
+:root[data-style="concrete-poetry"] .hero__title .hl:nth-child(3) { justify-content: flex-start; margin-left: 14%; }
+:root[data-style="concrete-poetry"] .hero__title .hw { display: inline-block; white-space: nowrap; transform: none; }
+:root[data-style="concrete-poetry"] .hero__title em {
+  display: inline-block;
+  padding: .08em .12em;
+  background: #f5c518;
+  transform: rotate(-6deg);
+}
+@media (max-width: 820px) {
+  :root[data-style="concrete-poetry"] .hero__title { font-size: clamp(1.6rem, 7.2vw, 3rem); gap: .22em; }
+  :root[data-style="concrete-poetry"] .hero__title .hl:nth-child(3) { margin-left: 10%; }
+}

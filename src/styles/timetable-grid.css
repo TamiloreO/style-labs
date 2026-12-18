@@ -384,3 +384,54 @@
   color: var(--sw-active-ink);
   border-color: transparent;
 }
+
+/* destination board above a six-lane timetable specimen. */
+:root[data-style="timetable-grid"] .hero__title {
+  padding: .28em .34em;
+  background: #17202a;
+  color: #fffdf8;
+  border-left: 8px solid #c75146;
+  font-size: clamp(2rem, 4.5vw, 3.5rem);
+  line-height: 1.05;
+}
+:root[data-style="timetable-grid"] .hero__title em { color: #ffaaa0; }
+:root[data-style="timetable-grid"] .hero__meta {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  padding-top: 0;
+  border: 1px solid #17202a;
+}
+:root[data-style="timetable-grid"] .hero__meta div {
+  min-width: 0;
+  margin: 0;
+  padding: 10px;
+  background: #eef1f5;
+  border-right: 1px solid #b9c1cb;
+}
+:root[data-style="timetable-grid"] .hero__meta div:nth-child(2) { background: #fffdf8; }
+:root[data-style="timetable-grid"] .hero__meta div:last-child { border-right: 0; }
+:root[data-style="timetable-grid"] .art__bars {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 9px;
+  height: auto;
+  padding: 16px 12px;
+  background-image: repeating-linear-gradient(90deg, #17202a20 0 1px, transparent 1px 16.666%);
+}
+:root[data-style="timetable-grid"] .art__bars i {
+  height: 13px !important;
+  width: 48%;
+  margin: 0;
+  opacity: 1;
+}
+:root[data-style="timetable-grid"] .art__bars i:nth-child(1) { width: 33%; margin-left: 0; }
+:root[data-style="timetable-grid"] .art__bars i:nth-child(2) { width: 50%; margin-left: 16%; }
+:root[data-style="timetable-grid"] .art__bars i:nth-child(3) { width: 33%; margin-left: 50%; }
+:root[data-style="timetable-grid"] .art__bars i:nth-child(4) { width: 66%; margin-left: 0; }
+:root[data-style="timetable-grid"] .art__bars i:nth-child(5) { width: 50%; margin-left: 33%; }
+:root[data-style="timetable-grid"] .art__bars i:nth-child(6) { width: 33%; margin-left: 66%; }
+@media (max-width: 560px) {
+  :root[data-style="timetable-grid"] .hero__title { font-size: clamp(1.9rem, 8.2vw, 2.5rem); }
+  :root[data-style="timetable-grid"] .hero__meta div { padding: 9px 6px; }
+}

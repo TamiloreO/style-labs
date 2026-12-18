@@ -565,3 +565,36 @@
   color: #35e7ff;
   font-style: normal;
 }
+
+/* Slanted chrome lettering makes the 1980s poster grammar explicit. */
+html[data-style="synthwave"] .hero__title {
+  font-style: italic;
+  padding-right: 0.12em;
+  background: none;
+  color: #fff0fc;
+  -webkit-text-fill-color: #fff0fc;
+  filter: drop-shadow(2px 3px 0 #6b247f) drop-shadow(0 0 12px rgba(255, 62, 181, 0.38));
+}
+html[data-style="synthwave"] .hero__title .hl {
+  background: linear-gradient(180deg, #ffffff 0%, #d9faff 36%, #85d8f2 44%, #ffffff 48%, #ff90d2 52%, #e2b2ff 80%, #fff0fc 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: 0.5px #f7deff;
+}
+html[data-style="synthwave"] .hero__title em {
+  color: #35e7ff;
+  -webkit-text-fill-color: #35e7ff;
+  -webkit-text-stroke: 0;
+}
+@media (min-width: 821px) {
+  html[data-style="synthwave"] .decor__b {
+    opacity: 0.6;
+  }
+}
+@media (max-width: 560px) {
+  html[data-style="synthwave"] .hero__title {
+    filter: drop-shadow(1px 2px 0 #6b247f) drop-shadow(0 0 8px rgba(255, 62, 181, 0.32));
+  }
+}

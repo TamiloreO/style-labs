@@ -209,3 +209,21 @@
   [data-style="lens-distortion"] .switcher__arrow { width:30px; }
   [data-style="lens-distortion"] .switcher__all { padding-inline:7px; font-size:.64rem; }
 }
+
+/* a bowed optical grid, not a slightly skewed flat grid. */
+:root[data-style="lens-distortion"] .decor__a {
+  inset:0; transform:none; opacity:.6;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 800' preserveAspectRatio='none'%3E%3Cg fill='none' stroke='%2395a5b3' stroke-opacity='.5' stroke-width='1.4'%3E%3Cpath d='M0 0Q420 400 0 800M150 0Q490 400 150 800M300 0Q545 400 300 800M450 0Q580 400 450 800M600 0V800M750 0Q620 400 750 800M900 0Q655 400 900 800M1050 0Q710 400 1050 800M1200 0Q780 400 1200 800M0 0Q600 240 1200 0M0 130Q600 290 1200 130M0 265Q600 345 1200 265M0 400H1200M0 535Q600 455 1200 535M0 670Q600 510 1200 670M0 800Q600 560 1200 800'/%3E%3C/g%3E%3C/svg%3E");
+  background-size:100% 100%; background-repeat:no-repeat;
+  -webkit-mask-image:none; mask-image:none;
+}
+:root[data-style="lens-distortion"] .decor__b { opacity:0; animation:none; }
+:root[data-style="lens-distortion"] .hero__title em {
+  display:inline-block; padding:.025em .14em .08em;
+  color:#101215; background:#ffd400; border-radius:50%;
+  box-shadow:0 0 0 2px #101215,0 0 0 3px #ffd400;
+  font-size:1.06em; line-height:1; font-style:italic;
+}
+@media (max-width:560px) {
+  :root[data-style="lens-distortion"] .decor__a { opacity:.48; background-size:160% 100%; background-position:center top; }
+}

@@ -478,3 +478,20 @@
     margin-top: 0;
   }
 }
+
+/* Keep the sticker and the strip collage. Confine fixed shapes to the margins. */
+html[data-style="maximalism"] .decor__a { left:-143px; }
+html[data-style="maximalism"] .decor__b { right:-115px; }
+html[data-style="maximalism"] .decor__c { left:-68px; }
+@media (max-width: 1080px) {
+  html[data-style="maximalism"] .decor__a { left:-166px; }
+  html[data-style="maximalism"] .decor__b { right:-131px; }
+  html[data-style="maximalism"] .decor__c { left:-87px; }
+  html[data-style="maximalism"] .decor__d { display:none; }
+  html[data-style="maximalism"] .hero__copy { position:relative; }
+  html[data-style="maximalism"] .hero__copy::after {
+    content:""; position:absolute; width:22px; height:22px; top:4px; right:8px;
+    background:var(--accent-2); border:2px solid var(--ink); box-shadow:4px 3px 0 var(--ink);
+    transform:rotate(25deg); pointer-events:none;
+  }
+}

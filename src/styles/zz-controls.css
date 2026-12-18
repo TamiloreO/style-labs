@@ -120,3 +120,25 @@ html {
   font: 0.75rem/1.5 system-ui, sans-serif;
 }
 .style-status:empty { display: none; }
+
+/* Long titles and three-digit indices must fit small picker cells. */
+.sheet__head > div, .style-card > * { min-inline-size: 0; }
+.sheet__title, .style-card__name, .style-card__meta { overflow-wrap: anywhere; }
+html[data-style] .switcher__name { white-space: normal; overflow-wrap: anywhere; line-height: 1.15; }
+@media (max-width: 820px), (pointer: coarse) {
+  html[data-style] :is(.switcher__arrow, .switcher__all, .sheet__close, .nav-toggle, .btn, .chip, .mobile-nav a, .art__zoom-btn) { min-height: 44px; }
+  html[data-style] :is(.switcher__arrow, .sheet__close, .art__zoom-btn) { min-width: 44px; }
+}
+@media (max-width: 820px) {
+  html[data-style] .switcher__bar { grid-template-columns: 44px minmax(0, 1fr) 44px auto; }
+  html[data-style] body { padding-bottom: calc(164px + env(safe-area-inset-bottom, 0px)); }
+  html[data-style] .site-header__inner .brand { min-width: 0; }
+  html[data-style] .brand__word { overflow-wrap: normal; }
+  html[data-style] .nav-toggle { flex-shrink: 0; }
+}
+@media (max-width: 360px) {
+  html[data-style] .switcher__bar { gap: 4px; padding-inline: 5px; }
+  html[data-style] .switcher__all { padding-inline: 7px; font-size: .72rem; }
+  html[data-style] .switcher__name { font-size: .75rem; }
+  html[data-style] .sheet__panel { padding-inline: 14px; }
+}

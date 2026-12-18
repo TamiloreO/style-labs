@@ -456,3 +456,52 @@
       18px 1px, 1px 11px, 10px 1px, 1px 6px;
   }
 }
+
+/* an engraved book-cover title plate, not a generic serif hero. */
+html[data-style="victorian"] .hero__copy .eyebrow {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  color: #702231;
+  letter-spacing: .16em;
+}
+html[data-style="victorian"] .hero__copy .hero__title {
+  position: relative;
+  max-width: none;
+  padding: 22px 12px 28px;
+  border-top: 5px double #9a7137;
+  border-bottom: 5px double #9a7137;
+  background: linear-gradient(90deg, transparent, rgba(247,240,225,.9) 18% 82%, transparent);
+  font-family: "IM Fell English", Georgia, serif;
+  font-weight: 400;
+  text-align: center;
+  line-height: 1.08;
+  letter-spacing: -.025em;
+  margin-bottom: 28px;
+}
+html[data-style="victorian"] .hero__copy .hero__title::before,
+html[data-style="victorian"] .hero__copy .hero__title::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  width: 18px;
+  height: 18px;
+  background: #702231;
+  border: 4px solid #efe5d2;
+  outline: 1px solid #9a7137;
+  transform: translateX(-50%) rotate(45deg);
+  pointer-events: none;
+}
+html[data-style="victorian"] .hero__copy .hero__title::before { top: -13px; }
+html[data-style="victorian"] .hero__copy .hero__title::after { bottom: -13px; }
+html[data-style="victorian"] .hero__copy .hero__title em {
+  color: #702231;
+  font-style: italic;
+}
+@media (max-width: 650px) {
+  html[data-style="victorian"] .hero__copy .hero__title {
+    padding: 18px 8px 22px;
+    font-size: clamp(2.25rem, 10.6vw, 3.4rem);
+    margin-bottom: 24px;
+  }
+}

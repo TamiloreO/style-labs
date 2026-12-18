@@ -521,3 +521,41 @@
   box-shadow: 0 6px 18px -10px rgba(59, 47, 77, 0.9),
     inset 0 0 0 1px rgba(255, 255, 255, 0.35);
 }
+
+/* The title becomes a displaced object, not a soft UI label. */
+html[data-style="surrealism"] .hero__title {
+  overflow: visible;
+  line-height: 1.16;
+}
+html[data-style="surrealism"] .hero__title em {
+  display: inline-block;
+  position: relative;
+  padding: 0.02em 0.18em 0.08em;
+  margin-inline: 0.03em;
+  border-radius: 52% 48% 9% 12% / 70% 65% 12% 16%;
+  background: #b9ddd1;
+  color: #3b2f4d;
+  transform: rotate(-8deg) translateY(-0.06em);
+  box-shadow: 0.14em 0.16em 0 #e8a68b;
+}
+/* Preserve the six existing forms, but break the upright chart logic. */
+html[data-style="surrealism"] .art__bars i:nth-child(3) {
+  transform: translateY(-44px) rotate(180deg) scale(0.84);
+  opacity: 1;
+}
+html[data-style="surrealism"] .art__bars i:nth-child(4) {
+  transform: translateY(-16px) rotate(-22deg) scale(0.9);
+}
+html[data-style="surrealism"] .art__bars i:nth-child(5) {
+  transform: translateY(-24px) rotate(16deg) scale(0.95);
+  opacity: 1;
+}
+@media (max-width: 560px) {
+  html[data-style="surrealism"] .hero__title {
+    margin-bottom: 26px;
+  }
+  html[data-style="surrealism"] .hero__title em {
+    padding-inline: 0.12em;
+    box-shadow: 0.11em 0.13em 0 #e8a68b;
+  }
+}

@@ -198,3 +198,44 @@
   [data-style="thermal-gradients"] .switcher__arrow { width:30px; }
   [data-style="thermal-gradients"] .switcher__all { padding-inline:6px; font-size:.58rem; }
 }
+
+/* visible infrared field, with a navy reading zone. */
+:root[data-style="thermal-gradients"] .hero {
+  position: relative;
+  isolation: isolate;
+}
+:root[data-style="thermal-gradients"] .hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 12px -12px;
+  border-radius: 2px;
+  background:
+    linear-gradient(90deg, #0b1030 0%, #0b1030f5 42%, #0b103000 78%),
+    radial-gradient(ellipse at 91% 28%, #ffe9a8 0 5%, #ffc247 9%, #ff6a3d 18%, #d73e78 29%, #703caf 42%, #272264 58%, #0b1030 75%);
+  pointer-events: none;
+}
+:root[data-style="thermal-gradients"] .hero__title em {
+  color: #ffd66b;
+  text-shadow: 0 0 22px #ff6a3d66;
+}
+:root[data-style="thermal-gradients"] .art {
+  border: 1px solid #ffad72;
+  background-color: #06070f;
+  box-shadow: 0 0 0 5px #080a1877, 0 20px 40px #03041099;
+}
+:root[data-style="thermal-gradients"] .hero__actions .btn:not(.btn--ghost) {
+  background: linear-gradient(110deg, #ff7750, #ffd16a);
+  color: #180703;
+  border-color: #ffd16a;
+}
+@media (max-width: 820px) {
+  :root[data-style="thermal-gradients"] .hero::before {
+    inset: 0 -12px;
+    background:
+      linear-gradient(180deg, #0b103055, #0b1030f5 220px, #0b1030 450px),
+      radial-gradient(ellipse 100% 240px at 100% 0%, #ffe9a8 0 6%, #ffc247 11%, #ff6a3d 23%, #d73e78 38%, #703caf 56%, #0b1030 78%);
+  }
+  :root[data-style="thermal-gradients"] .hero__title { text-shadow: 0 2px 10px #06070f; }
+  :root[data-style="thermal-gradients"] .eyebrow { color: #ffd0b8; }
+}

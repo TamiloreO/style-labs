@@ -1,0 +1,154 @@
+/* de-stijl-partitions: original CSS interpretation of documented video evidence. */
+[data-style="de-stijl-partitions"] {
+  --swatch-1: #f6f4e9;
+  --swatch-2: #c5352b;
+  --swatch-3: #24529b;
+  --bg: #f6f4e9; --bg-2: #fffdf6; --ink: #111619; --ink-2: #40484b; --ink-3: #40484b;
+  --line: #111619; --surface: #fffdf6; --surface-2: #f6f4e9;
+  --accent: #f2cf38; --accent-2: #24529b; --on-accent: #fffdf6;
+  --font-display: "Work Sans", Arial, sans-serif; --font-text: "Work Sans", Arial, sans-serif; --font-label: "Work Sans", Arial, sans-serif;
+  --display-size: clamp(2.5rem, 4.8vw, 4.5rem); --display-weight: 700; --display-lh: 1.04;
+  --display-track: -.035em; --display-case: none; --body-size: 1.0625rem;
+  --label-size: .75rem; --label-track: .08em; --label-weight: 600;
+  --radius: 0; --radius-sm: 0; --radius-lg: 0; --tile-radius: 0;
+  --border-w: 1px; --shadow: none; --card-shadow: none;
+  --maxw: 1200px; --pad: clamp(18px, 4vw, 48px); --section-y: clamp(56px, 7vw, 100px);
+  --gap: clamp(18px, 2.5vw, 32px); --card-pad: clamp(22px, 3vw, 36px);
+  --btn-radius: 0; --btn-bg: #111619; --btn-ink: #fffdf6; --btn-border: 1px solid #111619;
+  --btn-pad: .9em 1.3em; --btn-weight: 600; --btn-case: none; --btn-track: 0; --btn-shadow: none;
+  --sw-bg: #111619; --sw-ink: #fffdf6; --sw-line: #40484b; --sw-active-bg: #f2cf38; --sw-active-ink: #111619;
+  --sw-radius: 0; --sw-font: "Work Sans", Arial, sans-serif; --sw-blur: 0px;
+}
+
+/* Shared readable controls, with no unscoped selectors. */
+[data-style="de-stijl-partitions"] .site-header { backdrop-filter: none; background: var(--bg); }
+[data-style="de-stijl-partitions"] .hero { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; }
+[data-style="de-stijl-partitions"] .hero__copy,
+[data-style="de-stijl-partitions"] .hero__art,
+[data-style="de-stijl-partitions"] .card,
+[data-style="de-stijl-partitions"] .tile { min-width: 0; }
+[data-style="de-stijl-partitions"] .hero__art { width: 100%; max-width: none; }
+[data-style="de-stijl-partitions"] .hero__title .hl { display: block; }
+[data-style="de-stijl-partitions"] .hero__title em { font-style: normal; }
+[data-style="de-stijl-partitions"] .hero__lede { line-height: 1.65; }
+[data-style="de-stijl-partitions"] .hero__meta dt { font-size: .75rem; }
+[data-style="de-stijl-partitions"] .hero__meta dd { font-size: 1.15rem; }
+[data-style="de-stijl-partitions"] .btn { min-height: 44px; max-width: 100%; }
+[data-style="de-stijl-partitions"] .btn:hover { transform: none; filter: brightness(.94); }
+[data-style="de-stijl-partitions"] .btn--ghost { background: transparent; color: var(--ink); }
+[data-style="de-stijl-partitions"] .btn--sm { min-height: 38px; }
+[data-style="de-stijl-partitions"] .nav-toggle { min-height: 44px; border-color: var(--ink); }
+[data-style="de-stijl-partitions"] .art { box-shadow: none; }
+[data-style="de-stijl-partitions"] .art__head { position: relative; z-index: 1; }
+[data-style="de-stijl-partitions"] .art__label,
+[data-style="de-stijl-partitions"] .art__num { font-size: .75rem; color: var(--ink); }
+[data-style="de-stijl-partitions"] .art__stat { position: relative; z-index: 1; }
+[data-style="de-stijl-partitions"] .art__stat span { font-size: .9rem; color: var(--ink-2); }
+[data-style="de-stijl-partitions"] .art__bars i { opacity: 1; transition: none; }
+[data-style="de-stijl-partitions"] .hero__art figcaption { font-size: .7rem; color: var(--ink-2); flex-wrap: wrap; }
+[data-style="de-stijl-partitions"] .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+[data-style="de-stijl-partitions"] .card__title { font-size: 1.5rem; }
+[data-style="de-stijl-partitions"] .card__body { font-size: 1rem; }
+[data-style="de-stijl-partitions"] .card__list { font-size: .94rem; }
+[data-style="de-stijl-partitions"] .card__link { font-size: .78rem; }
+[data-style="de-stijl-partitions"] .tile__label { font-size: .75rem; }
+[data-style="de-stijl-partitions"] .tile__note { font-size: .95rem; }
+[data-style="de-stijl-partitions"] .tile__quote { font-size: 1.25rem; }
+[data-style="de-stijl-partitions"] .quote__cite { font-size: .95rem; }
+[data-style="de-stijl-partitions"] .closing__body { max-width: 54ch; }
+[data-style="de-stijl-partitions"] .switcher__bar { box-shadow: none; backdrop-filter: none; }
+[data-style="de-stijl-partitions"] .switcher__count { opacity: 1; }
+[data-style="de-stijl-partitions"] .chip { background: #ffffff14; }
+[data-style="de-stijl-partitions"] .chip[aria-pressed="true"] { background: var(--sw-active-bg); color: var(--sw-active-ink); }
+[data-style="de-stijl-partitions"] .sheet__panel { border-radius: var(--radius); border-top: 4px solid var(--accent); }
+[data-style="de-stijl-partitions"] .style-card { border-radius: var(--radius); }
+[data-style="de-stijl-partitions"] .style-card__meta { color: var(--ink-2); }
+[data-style="de-stijl-partitions"] :focus-visible { outline: 3px solid var(--accent-2); outline-offset: 4px; }
+
+/* The composition and component grammar unique to this skin. */
+[data-style="de-stijl-partitions"] .site-header { background: #fffdf6; border-bottom: 7px solid #111619; }
+[data-style="de-stijl-partitions"] .brand__mark { color: #c5352b; }
+[data-style="de-stijl-partitions"] .hero { gap: 0; padding: 0; margin-block: clamp(28px, 5vw, 64px); border: 7px solid #111619; align-items: stretch; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); }
+[data-style="de-stijl-partitions"] .hero__copy { padding: clamp(20px, 3vw, 40px); background: #fffdf6; border-right: 7px solid #111619; }
+[data-style="de-stijl-partitions"] .hero__title { font-weight: 600; letter-spacing: -.045em; line-height: 1.1; }
+[data-style="de-stijl-partitions"] .hero__title .hl:nth-child(2) { background: #f2cf38; padding: .08em .13em; margin-block: .12em; }
+[data-style="de-stijl-partitions"] .hero__title em { color: #c5352b; }
+[data-style="de-stijl-partitions"] .eyebrow { letter-spacing: .04em; color: #111619; }
+[data-style="de-stijl-partitions"] .eyebrow__dot { background: #c5352b; border-radius: 0; }
+[data-style="de-stijl-partitions"] .hero__meta { border-top: 5px solid #111619; }
+[data-style="de-stijl-partitions"] .hero__art { display: flex; flex-direction: column; background: #f2cf38; }
+[data-style="de-stijl-partitions"] .art__viewport { flex: 1; }
+[data-style="de-stijl-partitions"] .art { height: 100%; display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); grid-template-rows: auto auto minmax(190px, 1fr); gap: 7px; padding: 0; border: 0; background: #111619; }
+[data-style="de-stijl-partitions"] .art__head { grid-column: 1 / -1; padding: 18px; border: 0; background: #24529b; }
+[data-style="de-stijl-partitions"] .art__head .art__label,
+[data-style="de-stijl-partitions"] .art__head .art__num { color: #fffdf6; }
+[data-style="de-stijl-partitions"] .art__dot { border-radius: 0; background: #f2cf38; }
+[data-style="de-stijl-partitions"] .art__stat { grid-column: 1 / -1; background: #fffdf6; margin: 0; padding: 28px; }
+[data-style="de-stijl-partitions"] .art__stat b { color: #b62921; font-size: clamp(3rem, 5vw, 5rem); font-weight: 600; }
+[data-style="de-stijl-partitions"] .art__bars { height: auto; padding: 0; display: grid; grid-template-columns: 1fr 2fr 1fr; grid-template-rows: 1fr 1.8fr 1fr; gap: 7px; align-items: stretch; }
+[data-style="de-stijl-partitions"] .art__bars i { height: auto; background: #fffdf6; }
+[data-style="de-stijl-partitions"] .art__bars i:nth-child(1) { grid-column: 1 / 3; background: #c5352b; }
+[data-style="de-stijl-partitions"] .art__bars i:nth-child(2) { grid-column: 3; grid-row: 1 / 3; background: #fffdf6; }
+[data-style="de-stijl-partitions"] .art__bars i:nth-child(3) { grid-column: 1; grid-row: 2 / 4; background: #f2cf38; }
+[data-style="de-stijl-partitions"] .art__bars i:nth-child(4) { grid-column: 2; grid-row: 2; background: #fffdf6; }
+[data-style="de-stijl-partitions"] .art__bars i:nth-child(5) { grid-column: 2; grid-row: 3; background: #24529b; }
+[data-style="de-stijl-partitions"] .art__bars i:nth-child(6) { grid-column: 3; grid-row: 3; background: #fffdf6; }
+[data-style="de-stijl-partitions"] .art__list { margin: 0; gap: 7px; grid-template-rows: 1.8fr 1fr .7fr; }
+[data-style="de-stijl-partitions"] .art__list span { width: 100%; height: auto; border-radius: 0; background: #fffdf6; }
+[data-style="de-stijl-partitions"] .art__list span:nth-child(2) { background: #24529b; }
+[data-style="de-stijl-partitions"] .art__list span:nth-child(3) { background: #c5352b; }
+[data-style="de-stijl-partitions"] .hero__art figcaption { background: #f2cf38; margin: 0; padding: 14px; border-top: 7px solid #111619; color: #111619; }
+[data-style="de-stijl-partitions"] .ticker { background: #fffdf6; border-block: 7px solid #111619; }
+[data-style="de-stijl-partitions"] .ticker__group { color: #111619; }
+[data-style="de-stijl-partitions"] .ticker__group i { color: #b62921; }
+[data-style="de-stijl-partitions"] .section__head { border-bottom: 7px solid #111619; }
+[data-style="de-stijl-partitions"] .cards { gap: 7px; background: #111619; border: 7px solid #111619; grid-template-columns: 1.2fr 1fr 1fr; }
+[data-style="de-stijl-partitions"] .card { border: 0; background: #fffdf6; }
+[data-style="de-stijl-partitions"] .card:nth-child(2) { background: #f2cf38; }
+[data-style="de-stijl-partitions"] .card__index { font-size: 1.5rem; color: #111619; }
+[data-style="de-stijl-partitions"] .card__link { border-top: 5px solid #111619; }
+[data-style="de-stijl-partitions"] .bento { gap: 7px; background: #111619; border: 7px solid #111619; }
+[data-style="de-stijl-partitions"] .tile { border: 0; }
+[data-style="de-stijl-partitions"] .tile--wide { background: #24529b; color: #fffdf6; --ink-2: #fffdf6; --ink-3: #fffdf6; }
+[data-style="de-stijl-partitions"] .tile--accent { background: #f2cf38; }
+[data-style="de-stijl-partitions"] .quote { border-block: 7px solid #111619; padding-inline: clamp(18px, 5vw, 60px); text-align: left; justify-items: start; background: #fffdf6; }
+[data-style="de-stijl-partitions"] .quote__text { max-width: 35ch; }
+[data-style="de-stijl-partitions"] .quote__avatar { border-radius: 0; background: #c5352b; }
+[data-style="de-stijl-partitions"] .closing__inner { border: 7px solid #111619; border-left-width: 28px; background: #f2cf38; }
+[data-style="de-stijl-partitions"] .switcher__bar { border: 3px solid #fffdf6; }
+[data-style="de-stijl-partitions"] .switcher__all { background: #24529b; color: #fffdf6; }
+
+@media (max-width: 980px) {
+[data-style="de-stijl-partitions"] .hero { grid-template-columns: minmax(0, 1fr); }
+[data-style="de-stijl-partitions"] .hero__art { max-width: none; }
+[data-style="de-stijl-partitions"] .cards { grid-template-columns: minmax(0, 1fr); }
+[data-style="de-stijl-partitions"] .card { margin: 0; }
+[data-style="de-stijl-partitions"] .section__head { grid-template-columns: minmax(0, 1fr); }
+[data-style="de-stijl-partitions"] .hero__copy { border-right: 0; border-bottom: 7px solid #111619; }
+[data-style="de-stijl-partitions"] .art { min-height: 480px; }
+}
+
+@media (max-width: 560px) {
+[data-style="de-stijl-partitions"] .hero__title { font-size: clamp(2.3rem, 9.2vw, 3.4rem); }
+[data-style="de-stijl-partitions"] .hero__actions { gap: 10px; }
+[data-style="de-stijl-partitions"] .hero__actions .btn { padding-inline: 1em; font-size: .82rem; }
+[data-style="de-stijl-partitions"] .bento { grid-template-columns: minmax(0, 1fr); }
+[data-style="de-stijl-partitions"] .tile,
+[data-style="de-stijl-partitions"] .tile--wide,
+[data-style="de-stijl-partitions"] .tile--tall { grid-column: 1 / -1; grid-row: auto; }
+[data-style="de-stijl-partitions"] .quote__text { font-size: clamp(1.45rem, 6vw, 2rem); }
+[data-style="de-stijl-partitions"] .closing__inner { padding: 24px; }
+[data-style="de-stijl-partitions"] .closing__title { font-size: 2rem; line-height: 1.12; }
+[data-style="de-stijl-partitions"] .hero { border-width: 5px; }
+[data-style="de-stijl-partitions"] .hero__copy { padding: 18px; }
+[data-style="de-stijl-partitions"] .art__stat { padding: 18px; }
+[data-style="de-stijl-partitions"] .art { min-height: 420px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+[data-style="de-stijl-partitions"] .ticker__track { animation: none; }
+[data-style="de-stijl-partitions"] .btn,
+[data-style="de-stijl-partitions"] .card,
+[data-style="de-stijl-partitions"] .chip,
+[data-style="de-stijl-partitions"] .art__bars i { transition: none; }
+}

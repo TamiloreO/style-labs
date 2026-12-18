@@ -1,4 +1,4 @@
-/* Style Lab: style registry, switcher, and small page behaviours. */
+/* Style Labs: style registry, switcher, and small page behaviours. */
 (function () {
   "use strict";
 
@@ -150,7 +150,8 @@
 
     var active = rail.querySelector('[aria-pressed="true"]');
     if (active && typeof active.scrollIntoView === "function") {
-      active.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" });
+      var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      active.scrollIntoView({ block: "nearest", inline: "center", behavior: reduce ? "instant" : "smooth" });
     }
 
     var meta = document.querySelector('meta[name="theme-color"]');
@@ -194,6 +195,10 @@
         }
       } catch (e) {}
       paintState();
+      // The active chip is only known when the new stylesheet has loaded.
+      if (opts && opts.railFocus && document.activeElement === opts.railFocus) {
+        rail.children[current].focus({ preventScroll: true });
+      }
       announce(entry, fromId, opts && opts.user);
     });
   }
@@ -293,8 +298,11 @@
     grid.appendChild(gridFrag);
   }
 
-  function step(delta) {
-    apply(STYLES[(current + delta + STYLES.length) % STYLES.length].id, { user: true });
+  function step(delta, focus) {
+    apply(STYLES[(current + delta + STYLES.length) % STYLES.length].id, {
+      user: true,
+      railFocus: focus && rail.contains(focus) ? focus : null,
+    });
   }
 
   document.getElementById("prev-style").addEventListener("click", function () {
@@ -393,12 +401,10 @@
 
     if (event.key === "ArrowRight") {
       event.preventDefault();
-      step(1);
-      if (rail.contains(focus)) rail.children[current].focus({ preventScroll: true });
+      step(1, focus);
     } else if (event.key === "ArrowLeft") {
       event.preventDefault();
-      step(-1);
-      if (rail.contains(focus)) rail.children[current].focus({ preventScroll: true });
+      step(-1, focus);
     }
   });
 
