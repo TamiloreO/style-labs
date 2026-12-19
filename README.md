@@ -13,16 +13,16 @@ Six of the styles in the lab. Each image opens that style, and a daily GitHub Ac
 <!-- samples:start -->
 <table>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=thermal-gradients"><img src="assets/screenshots/thermal-gradients.webp?v=dab6d35279" alt="Thermal gradients"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=conversational-navigation"><img src="assets/screenshots/conversational-navigation.webp?v=147a3e0f9e" alt="Conversational"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=cobalt-ceramic"><img src="assets/screenshots/cobalt-ceramic.webp?v=e1fdf132e6" alt="Cobalt ceramic"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=stained-glass-tracery"><img src="assets/screenshots/stained-glass-tracery.webp?v=d34d3c170d" alt="Stained glass tracery"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=constructivism"><img src="assets/screenshots/constructivism.webp?v=627820405e" alt="Constructivism"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=ethereal"><img src="assets/screenshots/ethereal.webp?v=3c1d9c84aa" alt="Ethereal"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=y2k-clear-plastic"><img src="assets/screenshots/y2k-clear-plastic.webp?v=1aafcc8a47" alt="Y2K clear plastic"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=grainy-gradients"><img src="assets/screenshots/grainy-gradients.webp?v=ec22bc7554" alt="Grainy gradients"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=y2k-chrome"><img src="assets/screenshots/y2k-chrome.webp?v=9c64cdfe61" alt="Y2K chrome"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=dark-deco"><img src="assets/screenshots/dark-deco.webp?v=2329662d62" alt="Dark Deco"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=web-one-homepage"><img src="assets/screenshots/web-one-homepage.webp?v=11662bf806" alt="Web 1.0 homepage"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=conceptual-sketch"><img src="assets/screenshots/conceptual-sketch.webp?v=3ef390a4f4" alt="Conceptual sketch"></a></td>
   </tr>
 </table>
 <!-- samples:end -->
