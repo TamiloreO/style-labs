@@ -13,16 +13,16 @@ Six of the styles in the lab. Each image opens that style, and a daily GitHub Ac
 <!-- samples:start -->
 <table>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=cobalt-ceramic"><img src="assets/screenshots/cobalt-ceramic.webp?v=e1fdf132e6" alt="Cobalt ceramic"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=stained-glass-tracery"><img src="assets/screenshots/stained-glass-tracery.webp?v=d34d3c170d" alt="Stained glass tracery"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=balloon-lettering"><img src="assets/screenshots/balloon-lettering.webp?v=f6c15ed160" alt="Balloon lettering"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=pixel-art"><img src="assets/screenshots/pixel-art.webp?v=2a4ed1be62" alt="Pixel art"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=y2k-clear-plastic"><img src="assets/screenshots/y2k-clear-plastic.webp?v=1aafcc8a47" alt="Y2K clear plastic"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=grainy-gradients"><img src="assets/screenshots/grainy-gradients.webp?v=ec22bc7554" alt="Grainy gradients"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=mesh-volume"><img src="assets/screenshots/mesh-volume.webp?v=546b2d6cda" alt="Mesh volume"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=de-stijl-partitions"><img src="assets/screenshots/de-stijl-partitions.webp?v=cfa9c7fa2a" alt="De Stijl partitions"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=web-one-homepage"><img src="assets/screenshots/web-one-homepage.webp?v=11662bf806" alt="Web 1.0 homepage"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=conceptual-sketch"><img src="assets/screenshots/conceptual-sketch.webp?v=3ef390a4f4" alt="Conceptual sketch"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=piano-roll"><img src="assets/screenshots/piano-roll.webp?v=5fd3f76a66" alt="Piano roll"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=cyberpunk"><img src="assets/screenshots/cyberpunk.webp?v=f5b9e2b454" alt="Cyberpunk"></a></td>
   </tr>
 </table>
 <!-- samples:end -->
