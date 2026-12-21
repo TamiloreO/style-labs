@@ -13,16 +13,16 @@ Six of the styles in the lab. Each image opens that style, and a daily GitHub Ac
 <!-- samples:start -->
 <table>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=balloon-lettering"><img src="assets/screenshots/balloon-lettering.webp?v=f6c15ed160" alt="Balloon lettering"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=pixel-art"><img src="assets/screenshots/pixel-art.webp?v=2a4ed1be62" alt="Pixel art"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=rams-braun"><img src="assets/screenshots/rams-braun.webp?v=0222cee643" alt="Rams / Braun"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=kawaii-mascot"><img src="assets/screenshots/kawaii-mascot.webp?v=863c7ed571" alt="Kawaii mascot"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=mesh-volume"><img src="assets/screenshots/mesh-volume.webp?v=546b2d6cda" alt="Mesh volume"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=de-stijl-partitions"><img src="assets/screenshots/de-stijl-partitions.webp?v=cfa9c7fa2a" alt="De Stijl partitions"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=die-cut-peel"><img src="assets/screenshots/die-cut-peel.webp?v=62b6f2f56a" alt="Die-cut peel"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=flat-color-planes"><img src="assets/screenshots/flat-color-planes.webp?v=119e8bda4c" alt="Flat color planes"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=piano-roll"><img src="assets/screenshots/piano-roll.webp?v=5fd3f76a66" alt="Piano roll"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=cyberpunk"><img src="assets/screenshots/cyberpunk.webp?v=f5b9e2b454" alt="Cyberpunk"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=web-one-homepage"><img src="assets/screenshots/web-one-homepage.webp?v=11662bf806" alt="Web 1.0 homepage"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=concrete-poetry"><img src="assets/screenshots/concrete-poetry.webp?v=0b282b3189" alt="Concrete poetry"></a></td>
   </tr>
 </table>
 <!-- samples:end -->
