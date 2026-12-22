@@ -13,16 +13,16 @@ Six of the styles in the lab. Each image opens that style, and a daily GitHub Ac
 <!-- samples:start -->
 <table>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=rams-braun"><img src="assets/screenshots/rams-braun.webp?v=0222cee643" alt="Rams / Braun"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=kawaii-mascot"><img src="assets/screenshots/kawaii-mascot.webp?v=863c7ed571" alt="Kawaii mascot"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=dark-deco"><img src="assets/screenshots/dark-deco.webp?v=2329662d62" alt="Dark Deco"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=memphis-confetti"><img src="assets/screenshots/memphis-confetti.webp?v=dadbf03161" alt="Memphis confetti"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=die-cut-peel"><img src="assets/screenshots/die-cut-peel.webp?v=62b6f2f56a" alt="Die-cut peel"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=flat-color-planes"><img src="assets/screenshots/flat-color-planes.webp?v=119e8bda4c" alt="Flat color planes"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=felt-texture"><img src="assets/screenshots/felt-texture.webp?v=7b02f2313f" alt="Felt texture"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=annual-report"><img src="assets/screenshots/annual-report.webp?v=a13aae5ea1" alt="Annual report covers"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=web-one-homepage"><img src="assets/screenshots/web-one-homepage.webp?v=11662bf806" alt="Web 1.0 homepage"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=concrete-poetry"><img src="assets/screenshots/concrete-poetry.webp?v=0b282b3189" alt="Concrete poetry"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=nasa-graphics"><img src="assets/screenshots/nasa-graphics.webp?v=986ccfaec6" alt="NASA graphics manual"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=jet-age-travel"><img src="assets/screenshots/jet-age-travel.webp?v=34452dc4ba" alt="Jet-age airline posters"></a></td>
   </tr>
 </table>
 <!-- samples:end -->
