@@ -13,16 +13,16 @@ Six of the styles in the lab. Each image opens that style, and a daily GitHub Ac
 <!-- samples:start -->
 <table>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=dark-deco"><img src="assets/screenshots/dark-deco.webp?v=2329662d62" alt="Dark Deco"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=memphis-confetti"><img src="assets/screenshots/memphis-confetti.webp?v=dadbf03161" alt="Memphis confetti"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=fluted-glass"><img src="assets/screenshots/fluted-glass.webp?v=85c28418e6" alt="Fluted glass"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=metro-panorama"><img src="assets/screenshots/metro-panorama.webp?v=958ff2c4ed" alt="Metro panorama"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=felt-texture"><img src="assets/screenshots/felt-texture.webp?v=7b02f2313f" alt="Felt texture"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=annual-report"><img src="assets/screenshots/annual-report.webp?v=a13aae5ea1" alt="Annual report covers"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=comic-sequence"><img src="assets/screenshots/comic-sequence.webp?v=40bf33be68" alt="Comic layout"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=mesh-volume"><img src="assets/screenshots/mesh-volume.webp?v=546b2d6cda" alt="Mesh volume"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=nasa-graphics"><img src="assets/screenshots/nasa-graphics.webp?v=986ccfaec6" alt="NASA graphics manual"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=jet-age-travel"><img src="assets/screenshots/jet-age-travel.webp?v=34452dc4ba" alt="Jet-age airline posters"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=contribution-year"><img src="assets/screenshots/contribution-year.webp?v=abbc856d53" alt="Contribution year"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=material-expressive"><img src="assets/screenshots/material-expressive.webp?v=d614b03b48" alt="Material Expressive"></a></td>
   </tr>
 </table>
 <!-- samples:end -->
