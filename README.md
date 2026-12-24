@@ -13,16 +13,16 @@ Six of the styles in the lab. Each image opens that style, and a daily GitHub Ac
 <!-- samples:start -->
 <table>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=fluted-glass"><img src="assets/screenshots/fluted-glass.webp?v=85c28418e6" alt="Fluted glass"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=metro-panorama"><img src="assets/screenshots/metro-panorama.webp?v=958ff2c4ed" alt="Metro panorama"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=exploded-isometric"><img src="assets/screenshots/exploded-isometric.webp?v=1f2e662494" alt="Exploded isometric"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=synthwave"><img src="assets/screenshots/synthwave.webp?v=7d8ae7cbf0" alt="Synthwave"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=comic-sequence"><img src="assets/screenshots/comic-sequence.webp?v=40bf33be68" alt="Comic layout"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=mesh-volume"><img src="assets/screenshots/mesh-volume.webp?v=546b2d6cda" alt="Mesh volume"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=contour-lines"><img src="assets/screenshots/contour-lines.webp?v=a433c97d45" alt="Contour lines"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=daily-broadsheet"><img src="assets/screenshots/daily-broadsheet.webp?v=15942bcbf9" alt="Daily broadsheet"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=contribution-year"><img src="assets/screenshots/contribution-year.webp?v=abbc856d53" alt="Contribution year"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=material-expressive"><img src="assets/screenshots/material-expressive.webp?v=d614b03b48" alt="Material Expressive"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=y2k"><img src="assets/screenshots/y2k.webp?v=60ec8eb8b9" alt="Y2K aesthetic"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=annual-report"><img src="assets/screenshots/annual-report.webp?v=a13aae5ea1" alt="Annual report covers"></a></td>
   </tr>
 </table>
 <!-- samples:end -->
