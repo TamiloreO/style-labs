@@ -13,16 +13,16 @@ Six of the styles in the lab. Each image opens that style, and a daily GitHub Ac
 <!-- samples:start -->
 <table>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=exploded-isometric"><img src="assets/screenshots/exploded-isometric.webp?v=1f2e662494" alt="Exploded isometric"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=synthwave"><img src="assets/screenshots/synthwave.webp?v=7d8ae7cbf0" alt="Synthwave"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=felt-texture"><img src="assets/screenshots/felt-texture.webp?v=7b02f2313f" alt="Felt texture"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=broadcast-scoreboard"><img src="assets/screenshots/broadcast-scoreboard.webp?v=1a113fe3fc" alt="Broadcast scoreboard"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=contour-lines"><img src="assets/screenshots/contour-lines.webp?v=a433c97d45" alt="Contour lines"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=daily-broadsheet"><img src="assets/screenshots/daily-broadsheet.webp?v=15942bcbf9" alt="Daily broadsheet"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=neo-brutalism"><img src="assets/screenshots/neo-brutalism.webp?v=9dfeff574c" alt="Neo-brutalism"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=retro-desktop"><img src="assets/screenshots/retro-desktop.webp?v=7332e4ae0b" alt="Retro desktop"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=y2k"><img src="assets/screenshots/y2k.webp?v=60ec8eb8b9" alt="Y2K aesthetic"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=annual-report"><img src="assets/screenshots/annual-report.webp?v=a13aae5ea1" alt="Annual report covers"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=victorian"><img src="assets/screenshots/victorian.webp?v=133a3b403f" alt="Victorian"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=risograph-overprint"><img src="assets/screenshots/risograph-overprint.webp?v=ce16cf1238" alt="Risograph"></a></td>
   </tr>
 </table>
 <!-- samples:end -->
