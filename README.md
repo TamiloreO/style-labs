@@ -13,16 +13,16 @@ Six of the styles in the lab. Each image opens that style, and a daily GitHub Ac
 <!-- samples:start -->
 <table>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=felt-texture"><img src="assets/screenshots/felt-texture.webp?v=7b02f2313f" alt="Felt texture"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=broadcast-scoreboard"><img src="assets/screenshots/broadcast-scoreboard.webp?v=1a113fe3fc" alt="Broadcast scoreboard"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=industrial-wayfinding"><img src="assets/screenshots/industrial-wayfinding.webp?v=164048bd33" alt="Wayfinding"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=bento"><img src="assets/screenshots/bento.webp?v=0b00aa6642" alt="Bento grid"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=neo-brutalism"><img src="assets/screenshots/neo-brutalism.webp?v=9dfeff574c" alt="Neo-brutalism"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=retro-desktop"><img src="assets/screenshots/retro-desktop.webp?v=7332e4ae0b" alt="Retro desktop"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=sato-gradients"><img src="assets/screenshots/sato-gradients.webp?v=40584a22c4" alt="Sato-inspired gradients"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=scrapbook"><img src="assets/screenshots/scrapbook.webp?v=1f7bb6aea6" alt="Scrapbook"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=victorian"><img src="assets/screenshots/victorian.webp?v=133a3b403f" alt="Victorian"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=risograph-overprint"><img src="assets/screenshots/risograph-overprint.webp?v=ce16cf1238" alt="Risograph"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=memphis-confetti"><img src="assets/screenshots/memphis-confetti.webp?v=dadbf03161" alt="Memphis confetti"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=blurred-photos"><img src="assets/screenshots/blurred-photos.webp?v=db2f6c2213" alt="Blurred photos"></a></td>
   </tr>
 </table>
 <!-- samples:end -->
