@@ -13,16 +13,16 @@ Six of the styles in the lab. Each image opens that style, and a daily GitHub Ac
 <!-- samples:start -->
 <table>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=industrial-wayfinding"><img src="assets/screenshots/industrial-wayfinding.webp?v=164048bd33" alt="Wayfinding"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=bento"><img src="assets/screenshots/bento.webp?v=0b00aa6642" alt="Bento grid"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=comic-sequence"><img src="assets/screenshots/comic-sequence.webp?v=40bf33be68" alt="Comic layout"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=concrete-poetry"><img src="assets/screenshots/concrete-poetry.webp?v=0b282b3189" alt="Concrete poetry"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=sato-gradients"><img src="assets/screenshots/sato-gradients.webp?v=40584a22c4" alt="Sato-inspired gradients"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=scrapbook"><img src="assets/screenshots/scrapbook.webp?v=1f7bb6aea6" alt="Scrapbook"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=luxury-typography"><img src="assets/screenshots/luxury-typography.webp?v=1f8d37bfd8" alt="Luxury typography"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=mesh-volume"><img src="assets/screenshots/mesh-volume.webp?v=546b2d6cda" alt="Mesh volume"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=memphis-confetti"><img src="assets/screenshots/memphis-confetti.webp?v=dadbf03161" alt="Memphis confetti"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=blurred-photos"><img src="assets/screenshots/blurred-photos.webp?v=db2f6c2213" alt="Blurred photos"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=bauhaus-primitives"><img src="assets/screenshots/bauhaus-primitives.webp?v=1394ff9786" alt="Bauhaus primitives"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=nouveau-whiplash"><img src="assets/screenshots/nouveau-whiplash.webp?v=6c96c1acd5" alt="Nouveau whiplash"></a></td>
   </tr>
 </table>
 <!-- samples:end -->
