@@ -13,16 +13,16 @@ Six of the styles in the lab. Each image opens that style, and a daily GitHub Ac
 <!-- samples:start -->
 <table>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=comic-sequence"><img src="assets/screenshots/comic-sequence.webp?v=40bf33be68" alt="Comic layout"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=concrete-poetry"><img src="assets/screenshots/concrete-poetry.webp?v=0b282b3189" alt="Concrete poetry"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=neumorphism"><img src="assets/screenshots/neumorphism.webp?v=da90e9c32b" alt="Neumorphism"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=victorian"><img src="assets/screenshots/victorian.webp?v=133a3b403f" alt="Victorian"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=luxury-typography"><img src="assets/screenshots/luxury-typography.webp?v=1f8d37bfd8" alt="Luxury typography"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=mesh-volume"><img src="assets/screenshots/mesh-volume.webp?v=546b2d6cda" alt="Mesh volume"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=activity-rings"><img src="assets/screenshots/activity-rings.webp?v=39a8730725" alt="Activity rings"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=risograph-overprint"><img src="assets/screenshots/risograph-overprint.webp?v=ce16cf1238" alt="Risograph"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=bauhaus-primitives"><img src="assets/screenshots/bauhaus-primitives.webp?v=1394ff9786" alt="Bauhaus primitives"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=nouveau-whiplash"><img src="assets/screenshots/nouveau-whiplash.webp?v=6c96c1acd5" alt="Nouveau whiplash"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=albers-color-fields"><img src="assets/screenshots/albers-color-fields.webp?v=7d1f3c4e3e" alt="Albers color fields"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=italian-futurism"><img src="assets/screenshots/italian-futurism.webp?v=37571b1847" alt="Italian futurism ads"></a></td>
   </tr>
 </table>
 <!-- samples:end -->
