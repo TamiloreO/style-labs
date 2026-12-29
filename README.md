@@ -13,16 +13,16 @@ Six of the styles in the lab. Each image opens that style, and a daily GitHub Ac
 <!-- samples:start -->
 <table>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=neumorphism"><img src="assets/screenshots/neumorphism.webp?v=da90e9c32b" alt="Neumorphism"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=victorian"><img src="assets/screenshots/victorian.webp?v=133a3b403f" alt="Victorian"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=contour-lines"><img src="assets/screenshots/contour-lines.webp?v=a433c97d45" alt="Contour lines"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=claymorphism"><img src="assets/screenshots/claymorphism.webp?v=d9220e8440" alt="Claymorphism"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=activity-rings"><img src="assets/screenshots/activity-rings.webp?v=39a8730725" alt="Activity rings"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=risograph-overprint"><img src="assets/screenshots/risograph-overprint.webp?v=ce16cf1238" alt="Risograph"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=parcel-barcode"><img src="assets/screenshots/parcel-barcode.webp?v=dd35b3ef78" alt="Parcel barcode"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=metro-panorama"><img src="assets/screenshots/metro-panorama.webp?v=958ff2c4ed" alt="Metro panorama"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=albers-color-fields"><img src="assets/screenshots/albers-color-fields.webp?v=7d1f3c4e3e" alt="Albers color fields"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=italian-futurism"><img src="assets/screenshots/italian-futurism.webp?v=37571b1847" alt="Italian futurism ads"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=skeuomorphism"><img src="assets/screenshots/skeuomorphism.webp?v=3bb62a9729" alt="Skeuomorphism"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=ethereal"><img src="assets/screenshots/ethereal.webp?v=3c1d9c84aa" alt="Ethereal"></a></td>
   </tr>
 </table>
 <!-- samples:end -->
