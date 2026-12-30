@@ -13,16 +13,16 @@ Six of the styles in the lab. Each image opens that style, and a daily GitHub Ac
 <!-- samples:start -->
 <table>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=contour-lines"><img src="assets/screenshots/contour-lines.webp?v=a433c97d45" alt="Contour lines"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=claymorphism"><img src="assets/screenshots/claymorphism.webp?v=d9220e8440" alt="Claymorphism"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=monochrome-directory"><img src="assets/screenshots/monochrome-directory.webp?v=0d000852de" alt="Monochrome directory"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=timetable-grid"><img src="assets/screenshots/timetable-grid.webp?v=1dd0b039f0" alt="Timetable grid"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=parcel-barcode"><img src="assets/screenshots/parcel-barcode.webp?v=dd35b3ef78" alt="Parcel barcode"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=metro-panorama"><img src="assets/screenshots/metro-panorama.webp?v=958ff2c4ed" alt="Metro panorama"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=grass-texture"><img src="assets/screenshots/grass-texture.webp?v=fb43ffe00a" alt="Grass texture"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=psychedelic-pop"><img src="assets/screenshots/psychedelic-pop.webp?v=121b57bc56" alt="Psychedelic pop ads"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=skeuomorphism"><img src="assets/screenshots/skeuomorphism.webp?v=3bb62a9729" alt="Skeuomorphism"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=ethereal"><img src="assets/screenshots/ethereal.webp?v=3c1d9c84aa" alt="Ethereal"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=googie-signs"><img src="assets/screenshots/googie-signs.webp?v=3aadf7dcde" alt="Googie signs"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=concrete-poetry"><img src="assets/screenshots/concrete-poetry.webp?v=0b282b3189" alt="Concrete poetry"></a></td>
   </tr>
 </table>
 <!-- samples:end -->
