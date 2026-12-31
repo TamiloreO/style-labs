@@ -13,16 +13,16 @@ Six of the styles in the lab. Each image opens that style, and a daily GitHub Ac
 <!-- samples:start -->
 <table>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=monochrome-directory"><img src="assets/screenshots/monochrome-directory.webp?v=0d000852de" alt="Monochrome directory"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=timetable-grid"><img src="assets/screenshots/timetable-grid.webp?v=1dd0b039f0" alt="Timetable grid"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=exploded-isometric"><img src="assets/screenshots/exploded-isometric.webp?v=1f2e662494" alt="Exploded isometric"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=albers-color-fields"><img src="assets/screenshots/albers-color-fields.webp?v=7d1f3c4e3e" alt="Albers color fields"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=grass-texture"><img src="assets/screenshots/grass-texture.webp?v=fb43ffe00a" alt="Grass texture"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=psychedelic-pop"><img src="assets/screenshots/psychedelic-pop.webp?v=121b57bc56" alt="Psychedelic pop ads"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=rams-braun"><img src="assets/screenshots/rams-braun.webp?v=0222cee643" alt="Rams / Braun"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=skeuomorphism"><img src="assets/screenshots/skeuomorphism.webp?v=3bb62a9729" alt="Skeuomorphism"></a></td>
   </tr>
   <tr>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=googie-signs"><img src="assets/screenshots/googie-signs.webp?v=3aadf7dcde" alt="Googie signs"></a></td>
-    <td><a href="https://tamiloreo.github.io/style-labs/?s=concrete-poetry"><img src="assets/screenshots/concrete-poetry.webp?v=0b282b3189" alt="Concrete poetry"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=jet-age-travel"><img src="assets/screenshots/jet-age-travel.webp?v=34452dc4ba" alt="Jet-age airline posters"></a></td>
+    <td><a href="https://tamiloreo.github.io/style-labs/?s=cinema-letterboard"><img src="assets/screenshots/cinema-letterboard.webp?v=7b094502f2" alt="Cinema letterboard"></a></td>
   </tr>
 </table>
 <!-- samples:end -->
